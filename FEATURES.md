@@ -189,6 +189,12 @@ The [`examples`](examples) folder (also on the Start Page) has a worked example 
 area. `full_feature_test.m` checks every feature, and `matlab_basics.m` shows files,
 function files, `textscan`, errors and the new plots.
 
+**Quick feature tests:** [`examples/quick`](examples/quick) has 12 short scripts, one per
+area (matrices, text and structs, control flow, calculus and optimisation, ODEs,
+interpolation, symbolic maths, 2-D plots, animation and export, files, control systems,
+statistics). Open one and press F5: each command prints `PASS` or `FAIL`. Its
+[README](examples/quick/README.md) lists the commands each script covers.
+
 ## What is not available yet
 
 - **Planned for 0.10:**
