@@ -1,4 +1,4 @@
-# Engineering Studio: releases
+﻿# Engineering Studio: releases
 
 An offline, MATLAB-style desktop environment for engineering students on Windows: write `.m`
 scripts, run them with F5, and get MATLAB-like output, figures and engineering tools, with no
@@ -32,7 +32,9 @@ Get-FileHash .\EngineeringStudio-Setup-0.9.0.exe -Algorithm SHA256
 |---|---|
 | `release-notes/` | Detailed technical notes for every release |
 | `examples/` | Example and test scripts (`.m`), simulation models (`.esmodel`) and sample data; `full_feature_test.m` exercises every feature |
-| `docs/` | The user manual (PDF) |
+| `docs/` | The user manual (PDF) and images |
+| [FEATURES.md](FEATURES.md) | Everything the program can do |
+| [INSTALL.md](INSTALL.md) | Installing, updating and removing |
 
 The example scripts also open from the Start Page inside the program.
 
