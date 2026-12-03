@@ -1,0 +1,196 @@
+{
+  "format": "engstudio-model",
+  "schema_version": 1,
+  "name": "rate_limited_pid",
+  "settings": {
+    "start_time": 0.0,
+    "stop_time": 15.0,
+    "solver": "ode45",
+    "rel_tol": 0.001,
+    "abs_tol": 1e-06,
+    "max_step": 0.01,
+    "fixed_step": 0.01
+  },
+  "blocks": [
+    {
+      "id": "Ref",
+      "type": "Step",
+      "name": "setpoint",
+      "params": {
+        "StepTime": 0.5
+      },
+      "position": [
+        20.0,
+        100.0
+      ],
+      "size": [
+        60.0,
+        40.0
+      ]
+    },
+    {
+      "id": "Limiter",
+      "type": "RateLimiter",
+      "name": "Limiter",
+      "params": {
+        "RisingSlewRate": 0.5,
+        "FallingSlewRate": -0.5
+      },
+      "position": [
+        130.0,
+        100.0
+      ],
+      "size": [
+        60.0,
+        40.0
+      ]
+    },
+    {
+      "id": "Error",
+      "type": "Sum",
+      "name": "Error",
+      "params": {
+        "Signs": "+-"
+      },
+      "position": [
+        250.0,
+        100.0
+      ],
+      "size": [
+        40.0,
+        50.0
+      ]
+    },
+    {
+      "id": "PID",
+      "type": "DiscretePID",
+      "name": "PID",
+      "params": {
+        "P": 2.0,
+        "I": 1.0,
+        "SampleTime": 0.05,
+        "UpperLimit": 5.0,
+        "LowerLimit": -5.0
+      },
+      "position": [
+        340.0,
+        100.0
+      ],
+      "size": [
+        80.0,
+        50.0
+      ]
+    },
+    {
+      "id": "Plant",
+      "type": "ZeroPole",
+      "name": "Plant",
+      "params": {
+        "Zeros": [],
+        "Poles": [
+          -1.0
+        ],
+        "Gain": 1.0
+      },
+      "position": [
+        470.0,
+        100.0
+      ],
+      "size": [
+        90.0,
+        50.0
+      ]
+    },
+    {
+      "id": "Scope1",
+      "type": "Scope",
+      "name": "Scope1",
+      "params": {
+        "NumInputs": 2.0,
+        "Title": "Limited setpoint and output"
+      },
+      "position": [
+        640.0,
+        90.0
+      ],
+      "size": [
+        60.0,
+        60.0
+      ]
+    },
+    {
+      "id": "Y",
+      "type": "ToWorkspace",
+      "name": "Y",
+      "params": {
+        "VariableName": "y"
+      },
+      "position": [
+        610.0,
+        220.0
+      ],
+      "size": [
+        60.0,
+        40.0
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "src": "Ref",
+      "src_port": 1,
+      "dst": "Limiter",
+      "dst_port": 1,
+      "points": []
+    },
+    {
+      "src": "Limiter",
+      "src_port": 1,
+      "dst": "Error",
+      "dst_port": 1,
+      "points": []
+    },
+    {
+      "src": "Error",
+      "src_port": 1,
+      "dst": "PID",
+      "dst_port": 1,
+      "points": []
+    },
+    {
+      "src": "PID",
+      "src_port": 1,
+      "dst": "Plant",
+      "dst_port": 1,
+      "points": []
+    },
+    {
+      "src": "Plant",
+      "src_port": 1,
+      "dst": "Error",
+      "dst_port": 2,
+      "points": []
+    },
+    {
+      "src": "Limiter",
+      "src_port": 1,
+      "dst": "Scope1",
+      "dst_port": 1,
+      "points": []
+    },
+    {
+      "src": "Plant",
+      "src_port": 1,
+      "dst": "Scope1",
+      "dst_port": 2,
+      "points": []
+    },
+    {
+      "src": "Plant",
+      "src_port": 1,
+      "dst": "Y",
+      "dst_port": 1,
+      "points": []
+    }
+  ]
+}
