@@ -1,10 +1,10 @@
-# Engineering Studio: features (version 0.9.0)
+# Engineering Studio: features (version 1.0.0)
 
 An offline, MATLAB-style desktop environment for engineering students. You write `.m`
 scripts, run them with F5, and get MATLAB-like output, figures and engineering tools. It runs
 entirely on your computer, with no licence server and no internet connection needed.
 
-![New plots in 0.9.0: imagesc, barh, patch and rectangle, pcolor](docs/images/plots-0.9.0.png)
+![Plots added in 0.9.0: imagesc, barh, patch and rectangle, pcolor](docs/images/plots-0.9.0.png)
 
 ## Contents
 - [The MATLAB-style language](#the-matlab-style-language)
@@ -15,7 +15,10 @@ entirely on your computer, with no licence server and no internet connection nee
 - [Simulation (Simulink-style block diagrams)](#simulation-simulink-style-block-diagrams)
 - [Engineering toolboxes](#engineering-toolboxes)
 - [Finite elements](#finite-elements)
-- [Mechanisms, gears and cams](#mechanisms-gears-and-cams)
+- [CAD Studio](#cad-studio)
+- [Vibrations](#vibrations)
+- [Machines: mechanisms, gears and cams](#machines-mechanisms-gears-and-cams)
+- [Property Tables](#property-tables)
 - [Lab work](#lab-work)
 - [Example scripts](#example-scripts)
 - [What is not available yet](#what-is-not-available-yet)
@@ -32,6 +35,11 @@ entirely on your computer, with no licence server and no internet connection nee
     called by its name, the same as in MATLAB.
 - **Errors:** `error`, `assert`, `try/catch err`, `MException`, `rethrow`.
 - **Workspaces:** `eval`, `evalin`, `assignin`, `narginchk`.
+- **Types:** `int8` ... `uint64` and `single` (saturating arithmetic), `string`, `datetime` /
+  `duration`, struct arrays, N-D arrays, RGB images (`imread`, `imshow`, `imwrite`),
+  `containers.Map`, `inputParser`, `onCleanup`.
+- **Interaction:** `input`, `keyboard`, `inputdlg`, `msgbox`, `questdlg`, `listdlg`,
+  `uigetfile`, `ginput`.
 - **About 800 built-in commands**, each with MATLAB's name and calling forms. They cover
   files and folders, text, dates, matrices, special functions, sets, missing data and more.
   `help name` explains any of them.
@@ -48,7 +56,8 @@ entirely on your computer, with no licence server and no internet connection nee
   Step (F10).
 - **Variables:** double-click a variable to open the Variables editor.
 - **Live scripts:** Run as Live Script shows code, output and figures together.
-- **Themes:** light, dark, MATLAB-style and your own.
+- **Themes:** light, dark, Soft Dark, MATLAB-style and your own (a ready Orange Accent
+  theme is in `examples/themes`).
 - **Files:** save and load workspaces (`.mat`), and reopen the scripts you had open.
 - **Updates:** a one-click update with a checksum check; settings and scripts are kept.
 
@@ -61,7 +70,8 @@ entirely on your computer, with no licence server and no internet connection nee
   - Matrix functions: `expm`, `null`, `pinv`.
 - **Calculus and roots:** `integral`, `integral2`, `integral3`, `fzero`, `fsolve`,
   `gradient`.
-- **Differential equations:** `ode45`, `ode23`, `ode15s`, `ode113`, with `odeset` options.
+- **Differential equations:** `ode45`, `ode23`, `ode15s`, `ode113`, with `odeset` options;
+  boundary-value and delay problems with `bvp4c`, `bvp5c`, `dde23`, and `pdepe`.
 - **Optimisation:** `fminsearch`, `fmincon`, `linprog`, `lsqcurvefit`, `lsqnonlin`,
   `lsqnonneg`.
 - **Interpolation:** `interp1`, `interp2`, `interpn`, `griddata`, `spline`, `pchip`.
@@ -83,12 +93,13 @@ entirely on your computer, with no licence server and no internet connection nee
   - Distributions and charts: `histogram`, `pie`, `boxplot`.
   - Fields and images: `quiver`, `imagesc`, `pcolor`.
   - Shapes: `patch`, `fill`, `rectangle`, `line`.
-  - Others: `polarplot`, `fplot`.
-- **3-D plots:** `surf`, `mesh`, `plot3`, `scatter3`, `contour` and `contourf`. They are
+  - Others: `polarplot`, `fplot`, `fimplicit`, `fcontour`, `yyaxis`, `annotation`.
+- **3-D plots:** `surf`, `mesh`, `plot3`, `scatter3`, `contour`, `contourf`, `fsurf`, `fmesh`
+  and `fplot3`. They are
   drawn by the graphics card, so turning and zooming stay smooth.
 - **Layout and labels:** `subplot`, `tiledlayout`, TeX labels such as `\theta_1` and
   `m/s^2`, legends, colormaps and `colorbar`.
-- **Animation:** `drawnow`, `animatedline`.
+- **Animation:** `drawnow`, `animatedline`, `hgtransform`, `getframe` / `movie`.
 - **Export:** PNG, SVG, PDF and animated GIF.
 - **Figure window:** edit titles, labels, limits and lines in the window itself; the
   Window menu lists all open figures.
@@ -145,8 +156,9 @@ There are 12 toolboxes with 104 functions:
 - **Engineering economics:** present and future value, IRR, depreciation, with MATLAB's
   function names.
 - **Machine design:** bearing life, bolted joints, power screws, press fits, belt drives.
-- **Formula database:** 146 engineering formulas. Search them, then solve for any variable
-  with units (APPS > Formula Database).
+- **Formula database:** 511 engineering formulas in 14 subjects (including aerospace,
+  manufacturing, chemical, civil and materials). Search them, then solve for any variable
+  with units; star favourites (APPS > Formula Database).
 
 ## Finite elements
 
@@ -154,10 +166,40 @@ There are 12 toolboxes with 104 functions:
   - Problems: static stress, and steady or transient heat conduction.
   - Geometry: boxes, cylinders or imported STL parts.
   - Commands: `createpde`, `generateMesh`, `solve`, `pdeplot3D`, and more.
+  - Natural frequencies and mode shapes: `createpde('structural', 'modal-solid')`.
+  - Import: `importGeometry` reads STL, OBJ, STEP and IGES; CAD Studio sends parts here.
+  - Large models: up to about 2 million nodes (multigrid solver).
   - Results are checked against beam and fin theory.
 - **2-D:** trusses, frames and plates, with stress contour plots.
 
-## Mechanisms, gears and cams
+## CAD Studio
+
+- **Parts from a history of steps:** boxes, cylinders, spheres, cones and tori; sketches;
+  extrude, revolve, union, cut, fillet, chamfer, shell, holes (counterbored, countersunk,
+  tapped M2-M30), mirror and patterns. Change any step and the later steps run again.
+- **Assemblies:** mates (coincident, distance, concentric, gear), Assembly > Turn,
+  exploded view, bill of materials, involute spur, helical, ring and rack gears.
+- **2-D drawings:** views with hidden lines, dimensions with tolerances, section views,
+  PDF / SVG / DXF export and a tolerance stack-up.
+- **Files:** STEP, IGES and STL; **Send to FEA** and **Send to Vibrations**.
+- About 40 `cad*` script commands (`cadbox`, `cadextrude`, `cadfillet`, `cadmate`, ...).
+
+## Vibrations
+
+- **Draw a model** of masses, discs, pulleys, springs, dampers, ropes, contacts and loads,
+  in 2-D or 3-D.
+- **Results on every change:** natural frequencies, animated mode shapes, time response,
+  FRF and transmissibility, static deflections.
+- **Extras:** 18 textbook presets, the working shown step by step, vibration absorbers,
+  parameter sweeps, measured data overlays, GIF / MP4 export, continuous systems, rotor
+  critical speeds and balancing, machine-condition checks.
+- About 60 script commands (`vibsystem`, `vibmodes`, `vibfrf`, `beammodes`, ...).
+
+## Machines: mechanisms, gears and cams
+
+One **Machines window** (APPS > Machines) with an app switcher and a 2-D / 3-D toggle, and 26
+example models in `examples/models`.
+
 
 - **Linkage solver:**
   - Mechanisms: four-bars, slider-cranks, six-bars, gear pairs, planetary trains, rack and
@@ -171,6 +213,18 @@ There are 12 toolboxes with 104 functions:
   - Results: profile, pressure angle, curvature, follower force and camshaft torque, with
     warnings for undercut and follower jump.
 - **Gear loads:** `gearforces` for spur, helical and bevel gears.
+- **3-D gears:** spur, helical, internal, rack, bevel and worm pairs; tooth contact, mesh
+  stiffness and transmission error; AGMA and Lewis strength; gear trains, planetary sets
+  and differentials; non-circular gears.
+- **More:** spatial linkages and linkage synthesis, barrel and end cams in 3-D, Geneva
+  wheels and cam indexers, and 3-D collisions.
+
+## Property Tables
+
+- Real-fluid data (CoolProp) for steam, air and refrigerants: any two of T, p, h, s, u, v,
+  x give every property; saturation and superheated tables.
+- T-s, h-s, p-h and psychrometric charts; Rankine, refrigeration and Brayton cycles; the
+  Moody diagram.
 
 ## Lab work
 
@@ -189,18 +243,17 @@ The [`examples`](examples) folder (also on the Start Page) has a worked example 
 area. `full_feature_test.m` checks every feature, and `matlab_basics.m` shows files,
 function files, `textscan`, errors and the new plots.
 
-**Quick feature tests:** [`examples/quick`](examples/quick) has 12 short scripts, one per
-area (matrices, text and structs, control flow, calculus and optimisation, ODEs,
-interpolation, symbolic maths, 2-D plots, animation and export, files, control systems,
-statistics). Open one and press F5: each command prints `PASS` or `FAIL`. Its
+**Quick feature tests:** [`examples/quick`](examples/quick) has 35 short scripts, one per
+area (from matrices, text, ODEs and plots to vibrations, cams, gears, property tables, CAD
+and FEA). Open one and press F5: each command prints `PASS` or `FAIL`. Its
 [README](examples/quick/README.md) lists the commands each script covers.
 
 ## What is not available yet
 
-- **Planned for 0.10:**
-  - Types: struct arrays; integer, `single` and `string` types; `datetime`.
-  - Plotting and interaction: `yyaxis`, `getframe`/`movie`, `ginput`, dialog boxes.
-- **Not possible yet:** arrays are 2-D, so N-D arrays, `interp3` and RGB images are not
-  available.
+- **FEA:** one linear isotropic material per part; no thermal stress or radiation; no
+  mode-shape animation yet.
+- **Language:** no `classdef`; `ode45` does not return a solution structure for `deval`;
+  `std` / `var` do not take `'omitnan'`; `datetime` and `containers.Map` are not saved to
+  .mat files; no time zones.
 
 The full manual is in [docs/Engineering_Studio_User_Manual.pdf](docs/Engineering_Studio_User_Manual.pdf).

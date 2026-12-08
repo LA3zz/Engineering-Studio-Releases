@@ -1,0 +1,38 @@
+{
+ "type": "groove",
+ "program": [
+  [
+   "rise",
+   40.0,
+   150.0,
+   "cycloidal"
+  ],
+  [
+   "dwell",
+   0.0,
+   30.0,
+   "cycloidal"
+  ],
+  [
+   "fall",
+   40.0,
+   150.0,
+   "cycloidal"
+  ],
+  [
+   "dwell",
+   0.0,
+   30.0,
+   "cycloidal"
+  ]
+ ],
+ "radius_mm": 80.0,
+ "depth_mm": 10.0,
+ "roller_mm": 8.0,
+ "rpm": 120.0,
+ "mass_kg": 1.0,
+ "spring_N_mm": 0.0,
+ "preload_N": 0.0,
+ "load_N": 50.0,
+ "gravity": false
+}

@@ -1,6 +1,7 @@
 %% SYSTEM IDENTIFICATION: A TRANSFER FUNCTION FROM MEASURED DATA
 % A plant we pretend not to know is driven by a square wave with noise; its output is
 % "measured" with a little sensor noise. arx and tfest fit models; compare shows the fit.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Make the measurements
 rng(7)

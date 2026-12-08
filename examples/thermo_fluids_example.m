@@ -1,4 +1,5 @@
 %% Thermodynamics, fluids and heat transfer - worked examples (Engineering Studio, Phase 8)
+clear   % start fresh: an old variable named like a function would hide it
 clear all; close all; clc
 
 %% 1. Air-standard cycles: Otto vs Diesel efficiency against compression ratio

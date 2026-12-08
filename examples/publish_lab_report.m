@@ -13,6 +13,7 @@
 % * Method: add masses one at a time and record the extension
 %
 % $$F = k\,x \qquad k = \frac{\sum x_i F_i}{\sum x_i^2}$$
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Measured data
 % Extensions |x| are in metres and loads |F| in newtons (masses times 9.81).

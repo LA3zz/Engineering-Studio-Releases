@@ -1,0 +1,112 @@
+{
+ "preset": "hooke",
+ "mechanism": {
+  "name": "hooke",
+  "gravity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "points": [
+   {
+    "name": "C",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "in_end",
+    "pos": [
+     -0.3,
+     -0.0,
+     -0.0
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "out_end",
+    "pos": [
+     0.2598076211353316,
+     0.14999999999999997,
+     0.0
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "A",
+    "pos": [
+     0.0,
+     0.0,
+     0.05
+    ],
+    "ground": false,
+    "mass": 0.0
+   },
+   {
+    "name": "B",
+    "pos": [
+     0.024999999999999998,
+     -0.04330127018922194,
+     0.0
+    ],
+    "ground": false,
+    "mass": 0.0
+   }
+  ],
+  "constraints": [
+   {
+    "name": "yoke_in",
+    "a": "C",
+    "b": "A",
+    "type": "Distance"
+   },
+   {
+    "name": "yoke_in2",
+    "a": "in_end",
+    "b": "A",
+    "type": "Distance"
+   },
+   {
+    "name": "yoke_out",
+    "a": "C",
+    "b": "B",
+    "type": "Distance"
+   },
+   {
+    "name": "yoke_out2",
+    "a": "out_end",
+    "b": "B",
+    "type": "Distance"
+   },
+   {
+    "name": "cross",
+    "a": "C",
+    "b": "A",
+    "c": "C",
+    "d": "B",
+    "type": "Square"
+   }
+  ],
+  "crank": {
+   "point": "A",
+   "centre": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "speed": 10.471975511965978
+  },
+  "loads": []
+ }
+}

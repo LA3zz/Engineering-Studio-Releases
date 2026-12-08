@@ -1,0 +1,113 @@
+{
+ "name": "Watt six-bar",
+ "gravity": 0.0,
+ "notes": "Two four-bars in series sharing the ternary rocker.",
+ "turns": 1,
+ "friction": 0.0,
+ "pin_radius": 0.01,
+ "points": [
+  [
+   "O2",
+   0.0,
+   0.0,
+   true
+  ],
+  [
+   "O4",
+   1.0,
+   0.0,
+   true
+  ],
+  [
+   "O6",
+   1.6,
+   0.8,
+   true
+  ],
+  [
+   "A",
+   0.15000000000000002,
+   0.25980762113533157,
+   false
+  ],
+  [
+   "B",
+   0.8769070617939247,
+   0.7904733572763826,
+   false
+  ],
+  [
+   "C",
+   0.5336772015505266,
+   0.1803969169532888,
+   false
+  ],
+  [
+   "D",
+   1.4326292075409368,
+   0.22381685391567985,
+   false
+  ]
+ ],
+ "links": [
+  [
+   "crank",
+   [
+    "O2",
+    "A"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "coupler",
+   [
+    "A",
+    "B"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "rocker",
+   [
+    "O4",
+    "B",
+    "C"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "link5",
+   [
+    "C",
+    "D"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "output",
+   [
+    "O6",
+    "D"
+   ],
+   0.0,
+   null,
+   null
+  ]
+ ],
+ "sliders": [],
+ "driver": [
+  "crank",
+  "O2",
+  6.283185307179585
+ ],
+ "loads": [],
+ "gears": []
+}

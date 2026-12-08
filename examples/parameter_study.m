@@ -2,6 +2,7 @@
 % A rectangular steel cantilever (width b, height h, length L) carries a tip load F.
 % Sweep the size, find which inputs matter most, then find the lightest beam that
 % meets the stress and deflection limits.
+clear   % start fresh: an old variable named like a function would hide it
 
 F = 2000;  L = 1.0;  E = 200e9;  rho = 7850;      % N, m, Pa, kg/m^3
 S_allow = 150e6;  d_allow = 0.005;                 % Pa, m

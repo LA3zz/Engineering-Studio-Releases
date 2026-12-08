@@ -1,0 +1,1879 @@
+{
+ "format": "engstudio-cad",
+ "version": 1,
+ "units": "mm",
+ "name": "Gearbox",
+ "features": [
+  {
+   "op": "box",
+   "target": "Housing",
+   "params": {
+    "dx": 320.0,
+    "dy": 200.0,
+    "dz": 160.0,
+    "origin": [
+     0,
+     0,
+     20.0
+    ],
+    "material": "cast_iron"
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "Housing",
+   "params": {
+    "size": 18,
+    "edges": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "op": "shell",
+   "target": "Housing",
+   "params": {
+    "thickness": 10,
+    "faces": [
+     2
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "Base",
+   "params": {
+    "dx": 400.0,
+    "dy": 260.0,
+    "dz": 20.0,
+    "origin": [
+     -40,
+     -30,
+     0
+    ]
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "Base",
+   "params": {
+    "size": 25,
+    "edges": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "Base"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "Flange",
+   "params": {
+    "dx": 350.0,
+    "dy": 230.0,
+    "dz": 14,
+    "origin": [
+     -15,
+     -15,
+     166.0
+    ]
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "Flange",
+   "params": {
+    "size": 25,
+    "edges": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "FlangeIn",
+   "params": {
+    "dx": 300.0,
+    "dy": 180.0,
+    "dz": 40,
+    "origin": [
+     10,
+     10,
+     150.0
+    ]
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "FlangeIn",
+   "params": {
+    "size": 8,
+    "edges": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Flange",
+   "params": {},
+   "inputs": [
+    "Flange",
+    "FlangeIn"
+   ]
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "Flange"
+   ]
+  },
+  {
+   "op": "cylinder",
+   "target": "BossA0",
+   "params": {
+    "r": 40,
+    "h": 30,
+    "origin": [
+     120.0,
+     -25,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "BossB0",
+   "params": {
+    "r": 40,
+    "h": 30,
+    "origin": [
+     120.0,
+     195.0,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "BossA0",
+    "BossB0"
+   ]
+  },
+  {
+   "op": "cylinder",
+   "target": "BossA1",
+   "params": {
+    "r": 50,
+    "h": 30,
+    "origin": [
+     200.0,
+     -25,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "BossB1",
+   "params": {
+    "r": 50,
+    "h": 30,
+    "origin": [
+     200.0,
+     195.0,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "BossA1",
+    "BossB1"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "RibA0",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     114.0,
+     -22,
+     20.0
+    ],
+    "material": "cast_iron"
+   }
+  },
+  {
+   "op": "box",
+   "target": "RibB0",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     114.0,
+     200.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "RibA0",
+    "RibB0"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "RibA1",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     194.0,
+     -22,
+     20.0
+    ],
+    "material": "cast_iron"
+   }
+  },
+  {
+   "op": "box",
+   "target": "RibB1",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     194.0,
+     200.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "RibA1",
+    "RibB1"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "RibA2",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     34.0,
+     -22,
+     20.0
+    ],
+    "material": "cast_iron"
+   }
+  },
+  {
+   "op": "box",
+   "target": "RibB2",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     34.0,
+     200.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "RibA2",
+    "RibB2"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "RibA3",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     274.0,
+     -22,
+     20.0
+    ],
+    "material": "cast_iron"
+   }
+  },
+  {
+   "op": "box",
+   "target": "RibB3",
+   "params": {
+    "dx": 12,
+    "dy": 22,
+    "dz": 50.0,
+    "origin": [
+     274.0,
+     200.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "RibA3",
+    "RibB3"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "Fin",
+   "params": {
+    "dx": 18,
+    "dy": 140.0,
+    "dz": 5,
+    "origin": [
+     320.0,
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "op": "pattern_linear",
+   "target": "Fin",
+   "params": {
+    "count": 6,
+    "step": [
+     0,
+     0,
+     16
+    ]
+   }
+  },
+  {
+   "op": "mirror",
+   "target": "Fin",
+   "params": {
+    "normal": [
+     1,
+     0,
+     0
+    ],
+    "point": [
+     160.0,
+     0,
+     0
+    ],
+    "keep": true
+   }
+  },
+  {
+   "op": "union",
+   "target": "Housing",
+   "params": {},
+   "inputs": [
+    "Housing",
+    "Fin"
+   ]
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     120.0,
+     -25,
+     100.0
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "diameter": 47.0,
+    "depth": null,
+    "kind": "counterbore",
+    "cb_diameter": 58.0,
+    "cb_depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     120.0,
+     225.0,
+     100.0
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": 58.0,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     200.0,
+     -25,
+     100.0
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "diameter": 62.0,
+    "depth": null,
+    "kind": "counterbore",
+    "cb_diameter": 74.0,
+    "cb_depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     200.0,
+     225.0,
+     100.0
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": 74.0,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     -20.0,
+     -12.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     -20.0,
+     212.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     160.0,
+     -12.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     160.0,
+     212.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     340.0,
+     -12.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     340.0,
+     212.0,
+     20.0
+    ],
+    "diameter": 14,
+    "kind": "counterbore",
+    "cb_diameter": 24,
+    "cb_depth": 6
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     20.0,
+     -5.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     20.0,
+     205.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     113.33333333333333,
+     -5.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     113.33333333333333,
+     205.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     206.66666666666666,
+     -5.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     206.66666666666666,
+     205.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     300.0,
+     -5.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     300.0,
+     205.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     -5.0,
+     60.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     325.0,
+     60.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     -5.0,
+     140.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     325.0,
+     140.0,
+     180.0
+    ],
+    "kind": "tapped",
+    "thread": "M8",
+    "diameter": 1,
+    "depth": 16
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Housing",
+   "params": {
+    "centre": [
+     -0.0,
+     100.0,
+     40
+    ],
+    "direction": [
+     1,
+     0,
+     0
+    ],
+    "kind": "tapped",
+    "thread": "M16",
+    "diameter": 1,
+    "depth": 10
+   }
+  },
+  {
+   "op": "sketch",
+   "target": "Window",
+   "params": {
+    "shape": "profile",
+    "plane": "XZ",
+    "offset": 0,
+    "segments": "240 40; L 290 40; A 302 52 290 64; L 240 64; A 228 52 240 40"
+   }
+  },
+  {
+   "op": "extrude_cut",
+   "target": "Housing",
+   "params": {
+    "distance": 15,
+    "both": true
+   },
+   "inputs": [
+    "Window"
+   ]
+  },
+  {
+   "op": "chamfer",
+   "target": "Housing",
+   "params": {
+    "size": 2,
+    "edges": [
+     428,
+     436,
+     438,
+     440,
+     441,
+     448,
+     450,
+     455
+    ]
+   }
+  },
+  {
+   "op": "gear",
+   "target": "Pinion",
+   "params": {
+    "kind": "spur",
+    "teeth": 20,
+    "module": 2.0,
+    "face": 30.0,
+    "bore": 25,
+    "origin": [
+     120.0,
+     85.0,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "angle": 0.0
+   }
+  },
+  {
+   "op": "gear",
+   "target": "Wheel",
+   "params": {
+    "kind": "spur",
+    "teeth": 60,
+    "module": 2.0,
+    "face": 30.0,
+    "bore": 35,
+    "origin": [
+     200.0,
+     85.0,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "angle": 183.0
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "Lighten",
+   "params": {
+    "r": 9,
+    "h": 32.0,
+    "origin": [
+     234.0,
+     84.0,
+     100.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "pattern_circular",
+   "target": "Lighten",
+   "params": {
+    "count": 6,
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "point": [
+     200.0,
+     0,
+     100.0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Wheel",
+   "params": {},
+   "inputs": [
+    "Wheel",
+    "Lighten"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "WheelKey",
+   "params": {
+    "dx": 10,
+    "dy": 32.0,
+    "dz": 5,
+    "origin": [
+     195.0,
+     84.0,
+     115.0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Wheel",
+   "params": {},
+   "inputs": [
+    "Wheel",
+    "WheelKey"
+   ]
+  },
+  {
+   "op": "box",
+   "target": "PinKey",
+   "params": {
+    "dx": 8,
+    "dy": 32.0,
+    "dz": 4,
+    "origin": [
+     116.0,
+     84.0,
+     110.5
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Pinion",
+   "params": {},
+   "inputs": [
+    "Pinion",
+    "PinKey"
+   ]
+  },
+  {
+   "op": "sketch",
+   "target": "InputShaftSk",
+   "params": {
+    "shape": "profile",
+    "plane": "XY",
+    "offset": 260.0,
+    "segments": "120 -75; L 130 -75; L 130 -28; L 132.5 -28; L 132.5 212; L 129 212; L 129 220; L 120 220"
+   }
+  },
+  {
+   "op": "revolve",
+   "target": "InputShaft",
+   "params": {
+    "angle": 360,
+    "point": [
+     120.0,
+     0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   },
+   "inputs": [
+    "InputShaftSk"
+   ]
+  },
+  {
+   "op": "chamfer",
+   "target": "InputShaft",
+   "params": {
+    "size": 1,
+    "edges": [
+     1,
+     8
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "InKey",
+   "params": {
+    "dx": 6,
+    "dy": 32,
+    "dz": 6,
+    "origin": [
+     117.0,
+     -70,
+     267.0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "InputShaft",
+   "params": {},
+   "inputs": [
+    "InputShaft",
+    "InKey"
+   ]
+  },
+  {
+   "op": "sketch",
+   "target": "Groove",
+   "params": {
+    "shape": "rectangle",
+    "w": 2,
+    "h": 1.5,
+    "centre": [
+     132.5,
+     82.0
+    ],
+    "plane": "XY",
+    "offset": 260.0
+   }
+  },
+  {
+   "op": "revolve_cut",
+   "target": "InputShaft",
+   "params": {
+    "angle": 360,
+    "point": [
+     120.0,
+     0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   },
+   "inputs": [
+    "Groove"
+   ]
+  },
+  {
+   "op": "sketch",
+   "target": "Groove",
+   "params": {
+    "shape": "rectangle",
+    "w": 2,
+    "h": 1.5,
+    "centre": [
+     132.5,
+     116.5
+    ],
+    "plane": "XY",
+    "offset": 260.0
+   }
+  },
+  {
+   "op": "revolve_cut",
+   "target": "InputShaft",
+   "params": {
+    "angle": 360,
+    "point": [
+     120.0,
+     0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   },
+   "inputs": [
+    "Groove"
+   ]
+  },
+  {
+   "op": "sketch",
+   "target": "OutputShaftSk",
+   "params": {
+    "shape": "profile",
+    "plane": "XY",
+    "offset": 260.0,
+    "segments": "200 -15; L 215 -15; L 215 79; L 220 79; L 220 85; L 217.5 85; L 217.5 230; L 214 230; L 214 285; L 200 285"
+   }
+  },
+  {
+   "op": "revolve",
+   "target": "OutputShaft",
+   "params": {
+    "angle": 360,
+    "point": [
+     200.0,
+     0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   },
+   "inputs": [
+    "OutputShaftSk"
+   ]
+  },
+  {
+   "op": "chamfer",
+   "target": "OutputShaft",
+   "params": {
+    "size": 1,
+    "edges": [
+     1,
+     11
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "OutKey",
+   "params": {
+    "dx": 8,
+    "dy": 40,
+    "dz": 6,
+    "origin": [
+     196.0,
+     240.0,
+     270.0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "OutputShaft",
+   "params": {},
+   "inputs": [
+    "OutputShaft",
+    "OutKey"
+   ]
+  },
+  {
+   "op": "cylinder",
+   "target": "Coupling",
+   "params": {
+    "r": 55,
+    "h": 14,
+    "origin": [
+     200.0,
+     270.0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "Hub",
+   "params": {
+    "r": 26,
+    "h": 30,
+    "origin": [
+     200.0,
+     245.0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Coupling",
+   "params": {},
+   "inputs": [
+    "Coupling",
+    "Hub"
+   ]
+  },
+  {
+   "op": "hole",
+   "target": "Coupling",
+   "params": {
+    "centre": [
+     200.0,
+     240.0,
+     260.0
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "diameter": 28,
+    "depth": null
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "Bolt",
+   "params": {
+    "r": 5.5,
+    "h": 20,
+    "origin": [
+     240.0,
+     267.0,
+     260.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "pattern_circular",
+   "target": "Bolt",
+   "params": {
+    "count": 6,
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "point": [
+     200.0,
+     0,
+     260.0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Coupling",
+   "params": {},
+   "inputs": [
+    "Coupling",
+    "Bolt"
+   ]
+  },
+  {
+   "op": "fillet",
+   "target": "Coupling",
+   "params": {
+    "size": 3,
+    "edges": [
+     13,
+     27
+    ]
+   }
+  },
+  {
+   "op": "chamfer",
+   "target": "Coupling",
+   "params": {
+    "size": 1.5,
+    "edges": [
+     2,
+     11
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "Cover",
+   "params": {
+    "dx": 350.0,
+    "dy": 230.0,
+    "dz": 12,
+    "origin": [
+     -15,
+     -15,
+     300.0
+    ],
+    "material": "aluminium"
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "Cover",
+   "params": {
+    "size": 25,
+    "edges": [
+     1,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "Cover",
+   "params": {
+    "size": 3,
+    "edges": [
+     1,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "op": "box",
+   "target": "CRib",
+   "params": {
+    "dx": 280.0,
+    "dy": 8,
+    "dz": 10,
+    "origin": [
+     20,
+     40,
+     311.0
+    ]
+   }
+  },
+  {
+   "op": "pattern_linear",
+   "target": "CRib",
+   "params": {
+    "count": 3,
+    "step": [
+     0,
+     56,
+     0
+    ]
+   }
+  },
+  {
+   "op": "fillet",
+   "target": "CRib",
+   "params": {
+    "size": 2,
+    "edges": [
+     2,
+     6,
+     10,
+     12,
+     14,
+     18,
+     22,
+     24,
+     26,
+     30,
+     34,
+     36
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Cover",
+   "params": {},
+   "inputs": [
+    "Cover",
+    "CRib"
+   ]
+  },
+  {
+   "op": "cylinder",
+   "target": "Filler",
+   "params": {
+    "r": 24,
+    "h": 22,
+    "origin": [
+     260.0,
+     100.0,
+     310.0
+    ]
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "Breather",
+   "params": {
+    "r": 16,
+    "h": 14,
+    "origin": [
+     60,
+     100.0,
+     310.0
+    ]
+   }
+  },
+  {
+   "op": "torus",
+   "target": "Eye",
+   "params": {
+    "R": 18,
+    "r": 6,
+    "origin": [
+     160.0,
+     100.0,
+     326.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "op": "union",
+   "target": "Cover",
+   "params": {},
+   "inputs": [
+    "Cover",
+    "Filler",
+    "Breather",
+    "Eye"
+   ]
+  },
+  {
+   "op": "fillet",
+   "target": "Cover",
+   "params": {
+    "size": 2,
+    "edges": [
+     2,
+     10,
+     87
+    ]
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     260.0,
+     100.0,
+     332.0
+    ],
+    "kind": "tapped",
+    "thread": "M24",
+    "diameter": 1,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     60,
+     100.0,
+     324.0
+    ],
+    "diameter": 6,
+    "depth": null
+   }
+  },
+  {
+   "op": "cylinder",
+   "target": "Vent",
+   "params": {
+    "r": 2.5,
+    "h": 30,
+    "origin": [
+     70,
+     100.0,
+     299.0
+    ]
+   }
+  },
+  {
+   "op": "pattern_circular",
+   "target": "Vent",
+   "params": {
+    "count": 8,
+    "point": [
+     60,
+     100.0,
+     0
+    ]
+   }
+  },
+  {
+   "op": "cut",
+   "target": "Cover",
+   "params": {},
+   "inputs": [
+    "Cover",
+    "Vent"
+   ]
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     20.0,
+     -5.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     20.0,
+     205.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     113.33333333333333,
+     -5.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     113.33333333333333,
+     205.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     206.66666666666666,
+     -5.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     206.66666666666666,
+     205.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     300.0,
+     -5.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     300.0,
+     205.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     -5.0,
+     60.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     325.0,
+     60.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     -5.0,
+     140.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Cover",
+   "params": {
+    "centre": [
+     325.0,
+     140.0,
+     312.0
+    ],
+    "diameter": 9,
+    "kind": "countersink",
+    "cs_diameter": 18,
+    "cs_angle": 90,
+    "depth": null
+   }
+  },
+  {
+   "op": "mate",
+   "target": "Cover",
+   "params": {
+    "kind": "coincident",
+    "face_a": 8,
+    "face_b": 94,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "Housing"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "InputShaft",
+   "params": {
+    "kind": "concentric",
+    "face_a": 135,
+    "face_b": 9,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "Housing"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "OutputShaft",
+   "params": {
+    "kind": "concentric",
+    "face_a": 136,
+    "face_b": 7,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "Housing"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "Coupling",
+   "params": {
+    "kind": "concentric",
+    "face_a": 9,
+    "face_b": 15,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "OutputShaft"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "Pinion",
+   "params": {
+    "kind": "concentric",
+    "face_a": 9,
+    "face_b": 103,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "InputShaft"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "Wheel",
+   "params": {
+    "kind": "concentric",
+    "face_a": 7,
+    "face_b": 252,
+    "offset": 0,
+    "flip": false
+   },
+   "inputs": [
+    "OutputShaft"
+   ]
+  },
+  {
+   "op": "mate",
+   "target": "Wheel",
+   "params": {
+    "kind": "gear",
+    "face_a": 103,
+    "face_b": 252,
+    "ratio": 0.3333333333333333
+   },
+   "inputs": [
+    "Pinion"
+   ]
+  },
+  {
+   "op": "material",
+   "target": "Pinion",
+   "params": {
+    "material": "steel"
+   }
+  },
+  {
+   "op": "material",
+   "target": "Wheel",
+   "params": {
+    "material": "steel"
+   }
+  },
+  {
+   "op": "material",
+   "target": "InputShaft",
+   "params": {
+    "material": "aisi4140"
+   }
+  },
+  {
+   "op": "material",
+   "target": "OutputShaft",
+   "params": {
+    "material": "aisi4140"
+   }
+  },
+  {
+   "op": "material",
+   "target": "Coupling",
+   "params": {
+    "material": "steel"
+   }
+  }
+ ],
+ "fixed": [
+  "Housing"
+ ],
+ "hidden": []
+}

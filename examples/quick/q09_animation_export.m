@@ -1,5 +1,6 @@
 %% QUICK TEST 9: animation and saving figures
 % Run with F5. A dot travels along a sine wave, then the figure is saved in four formats.
+clear   % start fresh: an old variable named like a function would hide it
 
 figure;
 h = animatedline('Color', 'b', 'LineWidth', 1.5);

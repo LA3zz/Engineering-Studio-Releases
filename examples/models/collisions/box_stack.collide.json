@@ -1,0 +1,10 @@
+{
+ "scene": "stack",
+ "count": 8,
+ "restitution": 0.5,
+ "friction": 0.4,
+ "gravity": 9.81,
+ "time_s": 3.0,
+ "steps_per_s": 240,
+ "iterations": 20
+}

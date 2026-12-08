@@ -1,5 +1,6 @@
 %% Control systems and PID - worked example (Engineering Studio, Phase 6)
 % Plant: DC motor position, G(s) = K / (s (J s + b)) with J = 0.01, b = 0.1, K = 0.5
+clear   % start fresh: an old variable named like a function would hide it
 clear all; close all; clc
 
 J = 0.01; b = 0.1; K = 0.5;

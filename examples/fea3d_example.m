@@ -1,6 +1,7 @@
 % 3-D finite elements with MATLAB PDE Toolbox commands: stress in a cantilever and heat in a fin.
 % Press F5. Four figures open: the geometry with face numbers, the mesh, the von Mises stress on
 % the deformed beam, and the temperature of the fin.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% 1. Steel cantilever, 1 m x 0.1 m x 0.1 m, 1 kN downward load on the free end
 model = createpde('structural', 'static-solid');

@@ -1,0 +1,120 @@
+{
+ "preset": "rssr",
+ "mechanism": {
+  "name": "rssr",
+  "gravity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "points": [
+   {
+    "name": "O1",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "O1b",
+    "pos": [
+     0.0,
+     0.0,
+     0.1
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "A",
+    "pos": [
+     0.1,
+     0.0,
+     0.0
+    ],
+    "ground": false,
+    "mass": 0.0
+   },
+   {
+    "name": "O2",
+    "pos": [
+     0.3,
+     0.0,
+     0.1
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "O2b",
+    "pos": [
+     0.3,
+     0.1,
+     0.1
+    ],
+    "ground": true,
+    "mass": 0.0
+   },
+   {
+    "name": "B",
+    "pos": [
+     0.4486289650954789,
+     0.0,
+     -0.03382612127177159
+    ],
+    "ground": false,
+    "mass": 0.0
+   }
+  ],
+  "constraints": [
+   {
+    "name": "crank",
+    "a": "O1",
+    "b": "A",
+    "type": "Distance"
+   },
+   {
+    "name": "crank2",
+    "a": "O1b",
+    "b": "A",
+    "type": "Distance"
+   },
+   {
+    "name": "coupler",
+    "a": "A",
+    "b": "B",
+    "type": "Distance"
+   },
+   {
+    "name": "rocker",
+    "a": "O2",
+    "b": "B",
+    "type": "Distance"
+   },
+   {
+    "name": "rocker2",
+    "a": "O2b",
+    "b": "B",
+    "type": "Distance"
+   }
+  ],
+  "crank": {
+   "point": "A",
+   "centre": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 10.471975511965978
+  },
+  "loads": []
+ }
+}

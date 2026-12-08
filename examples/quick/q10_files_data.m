@@ -1,5 +1,6 @@
 %% QUICK TEST 10: reading and writing data files
 % Run with F5. Everything is written to a temporary folder.
+clear   % start fresh: an old variable named like a function would hide it
 
 folder = fullfile(tempdir, 'es_quick_files');
 if ~isfolder(folder), mkdir(folder); end

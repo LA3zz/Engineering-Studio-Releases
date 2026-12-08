@@ -1,0 +1,99 @@
+{
+ "name": "Planetary gear train",
+ "gravity": 0.0,
+ "notes": "Fixed ring (radius 0.2 m): arm speed = 0.3333 x sun speed.",
+ "turns": 3,
+ "friction": 0.0,
+ "pin_radius": 0.01,
+ "points": [
+  [
+   "O",
+   0.0,
+   0.0,
+   true
+  ],
+  [
+   "S",
+   6.123233995736766e-18,
+   0.1,
+   false
+  ],
+  [
+   "P",
+   0.15000000000000002,
+   0.0,
+   false
+  ],
+  [
+   "Q",
+   0.15000000000000002,
+   0.05,
+   false
+  ]
+ ],
+ "links": [
+  [
+   "sun",
+   [
+    "O",
+    "S"
+   ],
+   0.0,
+   0.0,
+   "O"
+  ],
+  [
+   "arm",
+   [
+    "O",
+    "P"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "planet",
+   [
+    "P",
+    "Q"
+   ],
+   0.0,
+   0.0,
+   "P"
+  ]
+ ],
+ "sliders": [],
+ "driver": [
+  "sun",
+  "O",
+  6.283185307179585
+ ],
+ "loads": [],
+ "gears": [
+  [
+   "sun",
+   "O",
+   0.1,
+   "planet",
+   "P",
+   0.05,
+   false,
+   false,
+   20.0,
+   0.0
+  ],
+  [
+   "planet",
+   "P",
+   0.05,
+   "ground",
+   "O",
+   0.2,
+   true,
+   false,
+   20.0,
+   0.0
+  ]
+ ]
+}

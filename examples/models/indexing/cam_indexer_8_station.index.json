@@ -1,0 +1,12 @@
+{
+ "kind": "indexer",
+ "slots": 8,
+ "crank_mm": 40.0,
+ "pin_mm": 0.0,
+ "index_angle_deg": 120.0,
+ "law": "modsine",
+ "rpm": 120.0,
+ "inertia": 0.2,
+ "load_torque": 2.0,
+ "compare": true
+}

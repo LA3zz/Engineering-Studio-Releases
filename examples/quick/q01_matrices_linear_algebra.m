@@ -1,5 +1,6 @@
 %% QUICK TEST 1: matrices, indexing and linear algebra
 % Run with F5. Every line prints PASS or FAIL; change a number to see a check fail.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Building matrices
 A = [4 -2 1; -2 4 -2; 1 -2 4];

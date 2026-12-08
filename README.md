@@ -23,7 +23,7 @@ scripts**. Download the newest installer from the
 To check a download by hand, compare it with the `.sha256` file attached to the release:
 
 ```powershell
-Get-FileHash .\EngineeringStudio-Setup-0.9.0.exe -Algorithm SHA256
+Get-FileHash .\EngineeringStudio-Setup-1.0.0.exe -Algorithm SHA256
 ```
 
 ## What is in this repository
@@ -31,7 +31,7 @@ Get-FileHash .\EngineeringStudio-Setup-0.9.0.exe -Algorithm SHA256
 | Folder | Contents |
 |---|---|
 | `release-notes/` | Detailed technical notes for every release |
-| `examples/` | Example and test scripts (`.m`), simulation models (`.esmodel`) and sample data; `full_feature_test.m` exercises every feature; `examples/quick/` has 12 short PASS/FAIL tests, one per area |
+| `examples/` | Example and test scripts (`.m`), simulation, CAD and machine models (`.esmodel`, `.escad`, ...) and sample data; `full_feature_test.m` exercises every feature; `examples/quick/` has 35 short PASS/FAIL tests, one per area |
 | `docs/` | The user manual (PDF) and images |
 | [FEATURES.md](FEATURES.md) | Everything the program can do |
 | [INSTALL.md](INSTALL.md) | Installing, updating and removing |

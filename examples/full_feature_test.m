@@ -4,6 +4,7 @@
 % Figures 1-9 show every plot type (8-9: control systems). Two files are written to the current folder:
 %   es_selftest_plot.png and es_selftest_anim.gif
 % Typical run time: about 15-30 s (most of it is the animation, ODEs and figure drawing).
+clear   % start fresh: an old variable named like a function would hide it
 
 clear all; close all; clc
 format short

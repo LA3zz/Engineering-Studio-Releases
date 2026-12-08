@@ -1,4 +1,5 @@
 % Lab analysis: uncertainty of a calculated value, line fit with statistics, report.
+clear   % start fresh: an old variable named like a function would hide it
 
 % 1. Resistance R = V / I from a voltage and a current measurement
 f = @(p) p(1) / p(2);
