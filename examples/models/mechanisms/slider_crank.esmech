@@ -1,0 +1,65 @@
+{
+ "name": "Slider-crank",
+ "gravity": 0.0,
+ "notes": "Stroke = 2 x crank for zero offset.",
+ "turns": 1,
+ "friction": 0.0,
+ "pin_radius": 0.01,
+ "points": [
+  [
+   "O",
+   0.0,
+   0.0,
+   true
+  ],
+  [
+   "A",
+   0.10000000000000003,
+   0.17320508075688773,
+   false
+  ],
+  [
+   "B",
+   0.7782329983125269,
+   0.0,
+   false
+  ]
+ ],
+ "links": [
+  [
+   "crank",
+   [
+    "O",
+    "A"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "rod",
+   [
+    "A",
+    "B"
+   ],
+   0.0,
+   null,
+   null
+  ]
+ ],
+ "sliders": [
+  [
+   "B",
+   0.0,
+   null,
+   0.0
+  ]
+ ],
+ "driver": [
+  "crank",
+  "O",
+  6.283185307179585
+ ],
+ "loads": [],
+ "gears": []
+}

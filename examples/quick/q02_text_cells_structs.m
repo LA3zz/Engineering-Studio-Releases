@@ -1,5 +1,6 @@
 %% QUICK TEST 2: text, cell arrays and structures
 % Run with F5. Every line prints PASS or FAIL.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Text
 name = 'Engineering Studio';

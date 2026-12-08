@@ -1,0 +1,71 @@
+{
+ "name": "Quick-return (crank-shaper)",
+ "gravity": 0.0,
+ "notes": "The arm swings slowly one way and quickly back.",
+ "turns": 1,
+ "friction": 0.0,
+ "pin_radius": 0.01,
+ "points": [
+  [
+   "O2",
+   0.0,
+   0.0,
+   true
+  ],
+  [
+   "O4",
+   0.0,
+   -0.4,
+   true
+  ],
+  [
+   "A",
+   0.10000000000000003,
+   0.17320508075688773,
+   false
+  ],
+  [
+   "S",
+   0.1546756962000482,
+   0.4866089493147643,
+   false
+  ]
+ ],
+ "links": [
+  [
+   "crank",
+   [
+    "O2",
+    "A"
+   ],
+   0.0,
+   null,
+   null
+  ],
+  [
+   "arm",
+   [
+    "O4",
+    "S"
+   ],
+   0.0,
+   null,
+   null
+  ]
+ ],
+ "sliders": [
+  [
+   "A",
+   0.0,
+   "arm",
+   0.0
+  ]
+ ],
+ "driver": [
+  "crank",
+  "O2",
+  6.283185307179585
+ ],
+ "loads": [],
+ "gears": []
+}

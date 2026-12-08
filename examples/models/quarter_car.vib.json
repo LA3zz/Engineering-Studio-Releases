@@ -1,0 +1,137 @@
+{
+ "engstudio": "vibration-model",
+ "version": 1,
+ "model": {
+  "dim": 2,
+  "g": 9.81,
+  "gdir": null,
+  "gravity": true,
+  "rayleigh": [
+   0.0,
+   0.0
+  ],
+  "modal_zeta": 0.0,
+  "bodies": [
+   {
+    "name": "body",
+    "kind": "mass",
+    "mass": 300.0,
+    "pos": [
+     0.0,
+     1.0
+    ],
+    "inertia": null,
+    "radius": 0.0,
+    "size": [
+     0.6,
+     0.25
+    ],
+    "angle": 0.0,
+    "free": [
+     "y"
+    ],
+    "moves": []
+   },
+   {
+    "name": "wheel",
+    "kind": "mass",
+    "mass": 40.0,
+    "pos": [
+     0.0,
+     0.4
+    ],
+    "inertia": null,
+    "radius": 0.0,
+    "size": [
+     0.3,
+     0.15
+    ],
+    "angle": 0.0,
+    "free": [
+     "y"
+    ],
+    "moves": []
+   },
+   {
+    "name": "road",
+    "kind": "base",
+    "mass": 0.0,
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "inertia": null,
+    "radius": 0.0,
+    "size": [
+     0.0,
+     0.0
+    ],
+    "angle": 0.0,
+    "free": [],
+    "moves": [
+     "y"
+    ]
+   }
+  ],
+  "elements": [
+   {
+    "name": "suspension",
+    "a": "wheel",
+    "b": "body",
+    "k": 20000.0,
+    "pa": [
+     -0.12,
+     0.475
+    ],
+    "pb": [
+     -0.12,
+     0.875
+    ],
+    "direction": null,
+    "free_length": null,
+    "eta": 0.0,
+    "k3": 0.0,
+    "gap": 0.0,
+    "one_sided": "",
+    "type": "Spring"
+   },
+   {
+    "name": "shock",
+    "a": "wheel",
+    "b": "body",
+    "c": 1500.0,
+    "pa": [
+     0.12,
+     0.475
+    ],
+    "pb": [
+     0.12,
+     0.875
+    ],
+    "direction": null,
+    "type": "Damper"
+   },
+   {
+    "name": "tyre",
+    "a": "road",
+    "b": "wheel",
+    "k": 180000.0,
+    "pa": [
+     0.0,
+     0.0
+    ],
+    "pb": [
+     0.0,
+     0.325
+    ],
+    "direction": null,
+    "free_length": null,
+    "eta": 0.0,
+    "k3": 0.0,
+    "gap": 0.0,
+    "one_sided": "",
+    "type": "Spring"
+   }
+  ]
+ }
+}

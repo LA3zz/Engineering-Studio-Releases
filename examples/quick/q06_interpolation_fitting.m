@@ -1,5 +1,6 @@
 %% QUICK TEST 6: interpolation and curve fitting
 % Run with F5. Every line prints PASS or FAIL.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Interpolation
 x = 0:4;  y = x.^2;

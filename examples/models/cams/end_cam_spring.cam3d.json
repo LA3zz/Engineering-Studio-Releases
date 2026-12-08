@@ -1,0 +1,38 @@
+{
+ "type": "end",
+ "program": [
+  [
+   "rise",
+   25.0,
+   120.0,
+   "345"
+  ],
+  [
+   "dwell",
+   0.0,
+   60.0,
+   "cycloidal"
+  ],
+  [
+   "fall",
+   25.0,
+   120.0,
+   "345"
+  ],
+  [
+   "dwell",
+   0.0,
+   60.0,
+   "cycloidal"
+  ]
+ ],
+ "radius_mm": 50.0,
+ "depth_mm": 10.0,
+ "roller_mm": 8.0,
+ "rpm": 200.0,
+ "mass_kg": 0.6,
+ "spring_N_mm": 4.0,
+ "preload_N": 60.0,
+ "load_N": 50.0,
+ "gravity": false
+}

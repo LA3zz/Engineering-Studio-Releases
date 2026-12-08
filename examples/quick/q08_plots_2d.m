@@ -1,5 +1,6 @@
 %% QUICK TEST 8: the 2-D plot types
 % Run with F5. Look at each figure: it should match its title.
+clear   % start fresh: an old variable named like a function would hide it
 
 x = linspace(0, 2*pi, 60);
 

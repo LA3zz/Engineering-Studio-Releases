@@ -1,0 +1,12 @@
+{
+ "kind": "internal",
+ "slots": 4,
+ "crank_mm": 40.0,
+ "pin_mm": 0.0,
+ "index_angle_deg": 120.0,
+ "law": "modsine",
+ "rpm": 60.0,
+ "inertia": 0.05,
+ "load_torque": 2.0,
+ "compare": false
+}

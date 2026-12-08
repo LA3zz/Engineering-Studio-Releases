@@ -1,5 +1,6 @@
 %% QUICK TEST 5: differential equations
 % Run with F5. Every line prints PASS or FAIL, then one figure compares the solvers.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% First order: dy/dt = -2 y, y(0) = 1  ->  y = exp(-2 t)
 f = @(t, y) -2 * y;

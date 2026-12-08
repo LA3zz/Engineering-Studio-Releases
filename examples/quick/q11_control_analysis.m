@@ -1,5 +1,6 @@
 %% QUICK TEST 11: control systems analysis
 % Run with F5. Every line prints PASS or FAIL, then the standard plots open.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Models
 G = tf(25, [1 4 25])              % wn = 5 rad/s, zeta = 0.4

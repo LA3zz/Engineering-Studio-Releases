@@ -20,7 +20,7 @@ no Python and no internet connection are needed after the download.
 Each release has a `.sha256` file. In PowerShell, run:
 
 ```powershell
-Get-FileHash .\EngineeringStudio-Setup-0.9.0.exe -Algorithm SHA256
+Get-FileHash .\EngineeringStudio-Setup-1.0.0.exe -Algorithm SHA256
 ```
 
 The hash it prints must match the one in the `.sha256` file.
@@ -34,7 +34,7 @@ The hash it prints must match the one in the `.sha256` file.
   new installer is downloaded and its checksum is checked. The program then restarts on the
   new version, and your settings and scripts are kept.
 - **Turning the check off:** **Help > Check for Updates Automatically**.
-- **Updating from 0.8.x:** the same steps work.
+- **Updating from 0.9.x or 0.8.x:** the same steps work.
 
 ## Removing
 

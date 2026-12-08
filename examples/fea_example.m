@@ -1,4 +1,5 @@
 %% 2-D finite element analysis - worked examples (Engineering Studio, Phase 8)
+clear   % start fresh: an old variable named like a function would hide it
 clear all; close all; clc
 
 %% 1. Pratt truss bridge: 4 panels of 3 m, 3 m high, 20 kN at each bottom joint

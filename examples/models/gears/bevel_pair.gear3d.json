@@ -1,0 +1,32 @@
+{
+ "kind": "bevel",
+ "teeth": [
+  20,
+  40
+ ],
+ "module_mm": 3.0,
+ "pressure_angle": 20.0,
+ "helix": 20.0,
+ "face_mm": 18.0,
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "shaft_angle": 90.0,
+ "worm_diameter_mm": 20.0,
+ "rpm": 900.0,
+ "strength": {
+  "torque": 50.0,
+  "quality": 6.0,
+  "Ko": 1.0,
+  "hardness": [
+   240.0,
+   200.0
+  ],
+  "grade": 1,
+  "cycles": 100000000.0,
+  "reliability": 0.99,
+  "mounting": "commercial",
+  "crowned": false
+ }
+}

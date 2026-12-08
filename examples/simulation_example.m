@@ -1,6 +1,7 @@
 %% Simulation from scripts (Engineering Studio, Phase 7)
 % Runs the example block diagrams in examples/models. Open them in the editor with
 % open_system('models/mass_spring_damper.esmodel') or Simulation > Open Model.
+clear   % start fresh: an old variable named like a function would hide it
 clear all; close all; clc
 here = 'models';   % relative to this script's folder (sim also looks there)
 

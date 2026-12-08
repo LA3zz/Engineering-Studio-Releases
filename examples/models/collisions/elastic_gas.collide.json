@@ -1,0 +1,10 @@
+{
+ "scene": "gas",
+ "count": 200,
+ "restitution": 1.0,
+ "friction": 0.0,
+ "gravity": 9.81,
+ "time_s": 2.0,
+ "steps_per_s": 240,
+ "iterations": 20
+}

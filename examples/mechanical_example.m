@@ -1,4 +1,5 @@
 %% Mechanical Engineering toolbox - worked examples (Engineering Studio, Phase 8)
+clear   % start fresh: an old variable named like a function would hide it
 clear all; close all; clc
 
 %% 1. Beam: simply supported steel beam with two point loads and its own weight

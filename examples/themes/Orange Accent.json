@@ -1,0 +1,20 @@
+{
+  "format": "engstudio-theme",
+  "version": 1,
+  "name": "Orange Accent",
+  "base": "dark",
+  "colors": {
+    "window": "#121212",
+    "base": "#0b0b0b",
+    "alt_base": "#1a1a1a",
+    "text": "#ececec",
+    "text_dim": "#a8a8a8",
+    "border": "#333333",
+    "accent": "#f38064",
+    "accent_text": "#140a06",
+    "button": "#1e1e1e",
+    "hover": "#2b2320",
+    "toolbar": "#161616",
+    "selection": "#6b3527"
+  }
+}

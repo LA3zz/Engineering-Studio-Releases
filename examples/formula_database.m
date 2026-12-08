@@ -1,6 +1,7 @@
 %% ENGINEERING FORMULA DATABASE
 % About 145 standard formulas: search them, show one, solve for any unknown with units.
 % The same is in a window: APPS > Formula Database (Ctrl+Shift+F).
+clear   % start fresh: an old variable named like a function would hide it
 
 formulas beam                       % search: every word must match
 formula('cantilever_deflection')    % equation, variables, units, example

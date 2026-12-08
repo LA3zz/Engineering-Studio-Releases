@@ -1,0 +1,110 @@
+{
+ "kind": "planetary",
+ "design": {
+  "ratio": 17.3,
+  "stages": 0,
+  "teeth": [
+   17,
+   100
+  ],
+  "reverted": false
+ },
+ "train": {
+  "stages": [
+   [
+    20,
+    60,
+    "external"
+   ],
+   [
+    18,
+    54,
+    "idler"
+   ],
+   [
+    20,
+    80,
+    "internal"
+   ]
+  ],
+  "rpm": 1500.0,
+  "torque": 10.0,
+  "efficiency": 0.98
+ },
+ "planetary": {
+  "sun": 24,
+  "ring": 72,
+  "planet": 0,
+  "planets": 4,
+  "fixed": "ring",
+  "input": "sun",
+  "rpm": 1000.0,
+  "torque": 10.0
+ },
+ "differential": {
+  "rpm": 3500.0,
+  "final": 3.5,
+  "track": 1.5,
+  "radius": 10.0,
+  "left": true,
+  "torque": 200.0
+ },
+ "worm": {
+  "starts": 1,
+  "teeth": 40,
+  "module_mm": 4.0,
+  "diameter_mm": 50.0,
+  "rpm": 1450.0,
+  "torque": 200.0,
+  "pressure_angle": 20.0,
+  "friction": 0.0,
+  "area": 0.0
+ },
+ "noncircular": {
+  "curve": "ellipse",
+  "a_mm": 50.0,
+  "e": 0.3,
+  "lobes": 2,
+  "turns": 1.0,
+  "module_mm": 2.0,
+  "radii_mm": "40 44 46 44 40 36 34 36"
+ },
+ "spectrum": {
+  "teeth": [
+   20,
+   47
+  ],
+  "rpm": 1500.0,
+  "harmonics": 3,
+  "mod_pinion": 0.2,
+  "mod_gear": 0.1,
+  "fm_index": 0.0,
+  "damaged": 0.0,
+  "noise": 0.01
+ },
+ "shaft": {
+  "span_mm": 300.0,
+  "loads": [
+   [
+    100.0,
+    -2000.0,
+    730.0
+   ],
+   [
+    200.0,
+    800.0,
+    0.0
+   ]
+  ],
+  "torque": 150.0,
+  "rpm": 1000.0,
+  "Sut_MPa": 690.0,
+  "Sy_MPa": 580.0,
+  "n": 1.5,
+  "Kf": 1.7,
+  "Kfs": 1.5,
+  "surface": "machined",
+  "life_h": 20000.0,
+  "reliability": 0.9
+ }
+}

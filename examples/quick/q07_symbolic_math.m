@@ -1,5 +1,6 @@
 %% QUICK TEST 7: symbolic mathematics
 % Run with F5. Every line prints PASS or FAIL. Results also print as formulas.
+clear   % start fresh: an old variable named like a function would hide it
 
 syms x t s
 

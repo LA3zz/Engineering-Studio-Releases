@@ -1,5 +1,6 @@
 %% Basic MATLAB functions: files, function files, errors, text and plots (0.9.0)
 % Run with F5. Everything is written to a temporary folder and removed at the end.
+clear   % start fresh: an old variable named like a function would hide it
 
 %% Files and folders
 work = fullfile(tempdir, 'es_basics_demo');

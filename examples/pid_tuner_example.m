@@ -9,6 +9,7 @@
 %   - Send to Workspace creates C = pid(Kp, Ki, Kd, Tf) here, so the lines at the bottom can
 %     check your design.
 % The same window opens from Simulation > PID Tuner... (type any plant there).
+clear   % start fresh: an old variable named like a function would hide it
 
 % Plant: a motor-like third-order lag, G(s) = 1 / (s + 1)^3
 G = tf(1, [1 3 3 1]);

@@ -1,0 +1,117 @@
+{
+ "format": "engstudio-cad",
+ "version": 1,
+ "units": "mm",
+ "name": "Bracket",
+ "features": [
+  {
+   "op": "box",
+   "target": "Bracket",
+   "params": {
+    "dx": 80,
+    "dy": 50,
+    "dz": 8,
+    "material": "al6061"
+   }
+  },
+  {
+   "op": "box",
+   "target": "Upright",
+   "params": {
+    "dx": 8,
+    "dy": 50,
+    "dz": 60
+   }
+  },
+  {
+   "op": "union",
+   "target": "Bracket",
+   "params": {},
+   "inputs": [
+    "Upright"
+   ]
+  },
+  {
+   "op": "hole",
+   "target": "Bracket",
+   "params": {
+    "centre": [
+     50,
+     15,
+     8
+    ],
+    "diameter": 8,
+    "depth": null
+   }
+  },
+  {
+   "op": "hole",
+   "target": "Bracket",
+   "params": {
+    "centre": [
+     50,
+     35,
+     8
+    ],
+    "diameter": 8,
+    "depth": null
+   }
+  },
+  {
+   "op": "sketch",
+   "target": "Rib profile",
+   "params": {
+    "shape": "polygon",
+    "points": [
+     [
+      8,
+      8
+     ],
+     [
+      40,
+      8
+     ],
+     [
+      8,
+      40
+     ]
+    ],
+    "plane": "XZ",
+    "offset": -21
+   }
+  },
+  {
+   "op": "extrude",
+   "target": "Rib",
+   "params": {
+    "distance": 8,
+    "material": "aluminium"
+   },
+   "inputs": [
+    "Rib profile"
+   ]
+  },
+  {
+   "op": "union",
+   "target": "Bracket",
+   "params": {},
+   "inputs": [
+    "Rib"
+   ]
+  },
+  {
+   "op": "cylinder",
+   "target": "Pin",
+   "params": {
+    "r": 4,
+    "h": 30,
+    "origin": [
+     50,
+     15,
+     -10
+    ],
+    "material": "steel"
+   }
+  }
+ ]
+}
