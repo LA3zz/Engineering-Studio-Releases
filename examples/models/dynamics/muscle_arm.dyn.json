@@ -1,0 +1,293 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "muscle_arm",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.001,
+  "integrator": "implicitfast",
+  "contacts": false,
+  "ground": null,
+  "ground_friction": 0.5,
+  "ground_restitution": 0.5,
+  "bodies": [
+   {
+    "name": "upper_arm",
+    "shape": "capsule",
+    "size": [
+     0.07,
+     0.28
+    ],
+    "mass": 2,
+    "pos": [
+     0.0,
+     0.0,
+     0.17
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": true,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "forearm",
+    "shape": "capsule",
+    "size": [
+     0.05,
+     0.24
+    ],
+    "mass": 1.2,
+    "pos": [
+     0.14,
+     0.0,
+     0.0
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "weight",
+    "shape": "sphere",
+    "size": [
+     0.09
+    ],
+    "mass": 3,
+    "pos": [
+     0.31,
+     0.0,
+     0.0
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "elbow",
+    "kind": "hinge",
+    "parent": "upper_arm",
+    "child": "forearm",
+    "anchor": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": -0.6,
+    "rate": 0.0,
+    "limits": [
+     -1.2,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.8,
+    "motor": null
+   },
+   {
+    "name": "grip",
+    "kind": "fixed",
+    "parent": "forearm",
+    "child": "weight",
+    "anchor": null,
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   }
+  ],
+  "loads": [],
+  "gears": [],
+  "cables": [
+   {
+    "name": "biceps",
+    "kind": "muscle",
+    "route": [
+     {
+      "body": "upper_arm",
+      "point": [
+       0.05,
+       0.0,
+       0.3
+      ],
+      "around": false
+     },
+     {
+      "body": "forearm",
+      "point": [
+       0.05,
+       0.0,
+       0.01
+      ],
+      "around": false
+     }
+    ],
+    "length": null,
+    "stiffness": 1000.0,
+    "damping": 0.0,
+    "force": 900,
+    "effort": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.8,
+      0.75
+     ],
+     [
+      2.5,
+      0.75
+     ],
+     [
+      2.8,
+      0.15
+     ],
+     [
+      5.0,
+      0.15
+     ]
+    ],
+    "reach": [
+     0.5,
+     1.2
+    ]
+   },
+   {
+    "name": "triceps",
+    "kind": "muscle",
+    "route": [
+     {
+      "body": "upper_arm",
+      "point": [
+       -0.05,
+       0.0,
+       0.3
+      ],
+      "around": false
+     },
+     {
+      "body": "forearm",
+      "point": [
+       -0.03,
+       0.0,
+       -0.01
+      ],
+      "around": false
+     }
+    ],
+    "length": null,
+    "stiffness": 1000.0,
+    "damping": 0.0,
+    "force": 500,
+    "effort": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.6,
+      0.0
+     ],
+     [
+      2.9,
+      0.3
+     ],
+     [
+      5.0,
+      0.3
+     ]
+    ],
+    "reach": [
+     0.5,
+     1.2
+    ]
+   }
+  ],
+  "soft": []
+ }
+}

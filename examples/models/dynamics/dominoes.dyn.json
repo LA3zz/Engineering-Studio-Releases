@@ -1,0 +1,396 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "dominoes",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.0005,
+  "integrator": "implicitfast",
+  "contacts": true,
+  "ground": 0.0,
+  "ground_friction": 0.5,
+  "ground_restitution": 0.5,
+  "bodies": [
+   {
+    "name": "d0",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.0,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d1",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.06,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d2",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.12,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d3",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.18,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d4",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.24,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d5",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.3,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d6",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.36,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "d7",
+    "shape": "box",
+    "size": [
+     0.01,
+     0.05,
+     0.1
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.42,
+     0.0,
+     0.05
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "bob",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.3,
+    "pos": [
+     -0.03,
+     0.0,
+     0.08
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "pin",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "bob",
+    "anchor": [
+     -0.03,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 1.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   }
+  ],
+  "loads": [],
+  "gears": []
+ }
+}

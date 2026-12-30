@@ -1,0 +1,585 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "four_legged_robot",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.001,
+  "integrator": "implicitfast",
+  "contacts": true,
+  "ground": 0.0,
+  "ground_friction": 1.0,
+  "ground_restitution": 0.0,
+  "bodies": [
+   {
+    "name": "trunk",
+    "shape": "box",
+    "size": [
+     0.5,
+     0.2,
+     0.1
+    ],
+    "mass": 8,
+    "pos": [
+     0.0,
+     0.0,
+     0.37203302475614913
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "front_left_thigh",
+    "shape": "capsule",
+    "size": [
+     0.05,
+     0.15000000000000002
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.2,
+     0.15,
+     0.2720330247561491
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": false
+   },
+   {
+    "name": "front_left_shin",
+    "shape": "capsule",
+    "size": [
+     0.04,
+     0.16
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.2,
+     0.15,
+     0.07203302475614909
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "front_right_thigh",
+    "shape": "capsule",
+    "size": [
+     0.05,
+     0.15000000000000002
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.2,
+     -0.15,
+     0.2720330247561491
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": false
+   },
+   {
+    "name": "front_right_shin",
+    "shape": "capsule",
+    "size": [
+     0.04,
+     0.16
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.2,
+     -0.15,
+     0.07203302475614909
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "back_left_thigh",
+    "shape": "capsule",
+    "size": [
+     0.05,
+     0.15000000000000002
+    ],
+    "mass": 0.5,
+    "pos": [
+     -0.2,
+     0.15,
+     0.2720330247561491
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": false
+   },
+   {
+    "name": "back_left_shin",
+    "shape": "capsule",
+    "size": [
+     0.04,
+     0.16
+    ],
+    "mass": 0.5,
+    "pos": [
+     -0.2,
+     0.15,
+     0.07203302475614909
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "back_right_thigh",
+    "shape": "capsule",
+    "size": [
+     0.05,
+     0.15000000000000002
+    ],
+    "mass": 0.5,
+    "pos": [
+     -0.2,
+     -0.15,
+     0.2720330247561491
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": false
+   },
+   {
+    "name": "back_right_shin",
+    "shape": "capsule",
+    "size": [
+     0.04,
+     0.16
+    ],
+    "mass": 0.5,
+    "pos": [
+     -0.2,
+     -0.15,
+     0.07203302475614909
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.0,
+    "restitution": 0.0,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "front_left_hip",
+    "kind": "hinge",
+    "parent": "trunk",
+    "child": "front_left_thigh",
+    "anchor": [
+     0.2,
+     0.15,
+     0.37203302475614913
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.43,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "(0.5 + -0.0700) - 0.1900*min(1, t)*(sin(16.336282*t)) + 0.2500*min(1, t)*max(0, cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "front_left_knee",
+    "kind": "hinge",
+    "parent": "front_left_thigh",
+    "child": "front_left_shin",
+    "anchor": [
+     0.2,
+     0.15,
+     0.17203302475614912
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": -1.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "-1.0 - 0.5000*min(1, t)*max(0, cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "front_right_hip",
+    "kind": "hinge",
+    "parent": "trunk",
+    "child": "front_right_thigh",
+    "anchor": [
+     0.2,
+     -0.15,
+     0.37203302475614913
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.43,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "(0.5 + -0.0700) - 0.1900*min(1, t)*(-sin(16.336282*t)) + 0.2500*min(1, t)*max(0, -cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "front_right_knee",
+    "kind": "hinge",
+    "parent": "front_right_thigh",
+    "child": "front_right_shin",
+    "anchor": [
+     0.2,
+     -0.15,
+     0.17203302475614912
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": -1.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "-1.0 - 0.5000*min(1, t)*max(0, -cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "back_left_hip",
+    "kind": "hinge",
+    "parent": "trunk",
+    "child": "back_left_thigh",
+    "anchor": [
+     -0.2,
+     0.15,
+     0.37203302475614913
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.43,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "(0.5 + -0.0700) - 0.1900*min(1, t)*(-sin(16.336282*t)) + 0.2500*min(1, t)*max(0, -cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "back_left_knee",
+    "kind": "hinge",
+    "parent": "back_left_thigh",
+    "child": "back_left_shin",
+    "anchor": [
+     -0.2,
+     0.15,
+     0.17203302475614912
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": -1.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "-1.0 - 0.5000*min(1, t)*max(0, -cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "back_right_hip",
+    "kind": "hinge",
+    "parent": "trunk",
+    "child": "back_right_thigh",
+    "anchor": [
+     -0.2,
+     -0.15,
+     0.37203302475614913
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.43,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "(0.5 + -0.0700) - 0.1900*min(1, t)*(sin(16.336282*t)) + 0.2500*min(1, t)*max(0, cos(16.336282*t))",
+     "gain": 330.0
+    }
+   },
+   {
+    "name": "back_right_knee",
+    "kind": "hinge",
+    "parent": "back_right_thigh",
+    "child": "back_right_shin",
+    "anchor": [
+     -0.2,
+     -0.15,
+     0.17203302475614912
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": -1.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 5.5,
+    "motor": {
+     "kind": "position",
+     "value": "-1.0 - 0.5000*min(1, t)*max(0, cos(16.336282*t))",
+     "gain": 330.0
+    }
+   }
+  ],
+  "loads": [],
+  "gears": [],
+  "cables": [],
+  "soft": []
+ }
+}

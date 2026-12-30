@@ -1,0 +1,233 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "slider_crank",
+  "gravity": [
+   0,
+   0,
+   -9.80665
+  ],
+  "step": 0.001,
+  "integrator": "rk4",
+  "contacts": false,
+  "ground": null,
+  "ground_friction": 0.5,
+  "ground_restitution": 0.5,
+  "bodies": [
+   {
+    "name": "crank",
+    "shape": "box",
+    "size": [
+     0.1,
+     0.02,
+     0.02
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.05,
+     0.0,
+     0.0
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "rod",
+    "shape": "box",
+    "size": [
+     0.4,
+     0.02,
+     0.02
+    ],
+    "mass": 0.5,
+    "pos": [
+     0.30000000000000004,
+     0.0,
+     0.0
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "slider",
+    "shape": "box",
+    "size": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "mass": 1.0,
+    "pos": [
+     0.5,
+     0.0,
+     0.0
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "main",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "crank",
+    "anchor": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": {
+     "kind": "speed",
+     "value": 6.283185307179586,
+     "gain": 5.0
+    }
+   },
+   {
+    "name": "pin",
+    "kind": "hinge",
+    "parent": "crank",
+    "child": "rod",
+    "anchor": [
+     0.1,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "guide",
+    "kind": "slider",
+    "parent": "world",
+    "child": "slider",
+    "anchor": null,
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "wrist",
+    "kind": "hinge",
+    "parent": "rod",
+    "child": "slider",
+    "anchor": [
+     0.5,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   }
+  ],
+  "loads": [],
+  "gears": []
+ }
+}

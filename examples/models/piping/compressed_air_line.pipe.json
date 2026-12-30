@@ -1,0 +1,149 @@
+{
+ "format": "engstudio-piping",
+ "version": 1,
+ "fluid": "Air",
+ "colour": "#d7dde4",
+ "T_amb": 293.15,
+ "h_out": 10.0,
+ "elbows": "long",
+ "nodes": [
+  {
+   "name": "Receiver",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 2.5,
+   "kind": "inlet",
+   "p": 700000.0,
+   "T": 303.15
+  },
+  {
+   "name": "N1",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 2.5,
+   "kind": "joint"
+  },
+  {
+   "name": "N2",
+   "x": 12.0,
+   "y": 0.0,
+   "z": 2.5,
+   "kind": "joint"
+  },
+  {
+   "name": "N3",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "N4",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 1.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tool 1",
+   "x": 6.0,
+   "y": 0.5,
+   "z": 1.0,
+   "kind": "outlet",
+   "p": 650000.0
+  },
+  {
+   "name": "N5",
+   "x": 12.0,
+   "y": 0.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "N6",
+   "x": 12.0,
+   "y": 0.0,
+   "z": 1.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tool 2",
+   "x": 12.0,
+   "y": 0.5,
+   "z": 1.0,
+   "kind": "outlet",
+   "p": 650000.0
+  }
+ ],
+ "links": [
+  {
+   "name": "P1",
+   "a": "Receiver",
+   "b": "N1",
+   "D": 0.025,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P2",
+   "a": "N1",
+   "b": "N2",
+   "D": 0.025,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P3",
+   "a": "N1",
+   "b": "N3",
+   "D": 0.012,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Tool valve 1",
+   "a": "N3",
+   "b": "N4",
+   "D": 0.012,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Ball",
+   "opening": 0.5
+  },
+  {
+   "name": "P4",
+   "a": "N4",
+   "b": "Tool 1",
+   "D": 0.006,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P5",
+   "a": "N2",
+   "b": "N5",
+   "D": 0.012,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Tool valve 2",
+   "a": "N5",
+   "b": "N6",
+   "D": 0.012,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Ball",
+   "opening": 0.5
+  },
+  {
+   "name": "P6",
+   "a": "N6",
+   "b": "Tool 2",
+   "D": 0.006,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  }
+ ],
+ "title": "Compressed-air line"
+}

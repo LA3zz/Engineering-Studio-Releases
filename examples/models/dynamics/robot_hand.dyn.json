@@ -1,0 +1,993 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "robot_hand",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.001,
+  "integrator": "implicitfast",
+  "contacts": true,
+  "ground": 0.0,
+  "ground_friction": 0.6,
+  "ground_restitution": 0.0,
+  "bodies": [
+   {
+    "name": "palm",
+    "shape": "box",
+    "size": [
+     0.1,
+     0.12,
+     0.025
+    ],
+    "mass": 0.6,
+    "pos": [
+     0.0,
+     0.0,
+     0.2
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "can",
+    "shape": "cylinder",
+    "size": [
+     0.066,
+     0.16
+    ],
+    "mass": 0.35,
+    "pos": [
+     0.0,
+     0.0,
+     0.08
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.8,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "index_upper",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.056999999999999995
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     0.045,
+     0.15000000000000002
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "index_tip",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.047
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     0.045,
+     0.07500000000000001
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "middle_upper",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.056999999999999995
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     0.015,
+     0.15000000000000002
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "middle_tip",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.047
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     0.015,
+     0.07500000000000001
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "ring_upper",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.056999999999999995
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     -0.015,
+     0.15000000000000002
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "ring_tip",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.047
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     -0.015,
+     0.07500000000000001
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "little_upper",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.056999999999999995
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     -0.045,
+     0.15000000000000002
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "little_tip",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.047
+    ],
+    "mass": 0.03,
+    "pos": [
+     0.055,
+     -0.045,
+     0.07500000000000001
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "thumb_upper",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.056999999999999995
+    ],
+    "mass": 0.03,
+    "pos": [
+     -0.055,
+     0.0,
+     0.15000000000000002
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   },
+   {
+    "name": "thumb_tip",
+    "shape": "capsule",
+    "size": [
+     0.018,
+     0.047
+    ],
+    "mass": 0.03,
+    "pos": [
+     -0.055,
+     0.0,
+     0.07500000000000001
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 1.2,
+    "restitution": 0.0,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "lift",
+    "kind": "slider",
+    "parent": "world",
+    "child": "palm",
+    "anchor": null,
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 100,
+    "motor": {
+     "kind": "position",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.2,
+       0.0
+      ],
+      [
+       2.4,
+       0.2
+      ],
+      [
+       4.0,
+       0.2
+      ]
+     ],
+     "gain": 8000
+    }
+   },
+   {
+    "name": "index_knuckle",
+    "kind": "hinge",
+    "parent": "palm",
+    "child": "index_upper",
+    "anchor": [
+     0.055,
+     0.045,
+     0.1875
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.15
+      ],
+      [
+       4.0,
+       0.15
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "index_bend",
+    "kind": "hinge",
+    "parent": "index_upper",
+    "child": "index_tip",
+    "anchor": [
+     0.055,
+     0.045,
+     0.11250000000000002
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.06
+      ],
+      [
+       4.0,
+       0.06
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "middle_knuckle",
+    "kind": "hinge",
+    "parent": "palm",
+    "child": "middle_upper",
+    "anchor": [
+     0.055,
+     0.015,
+     0.1875
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.15
+      ],
+      [
+       4.0,
+       0.15
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "middle_bend",
+    "kind": "hinge",
+    "parent": "middle_upper",
+    "child": "middle_tip",
+    "anchor": [
+     0.055,
+     0.015,
+     0.11250000000000002
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.06
+      ],
+      [
+       4.0,
+       0.06
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "ring_knuckle",
+    "kind": "hinge",
+    "parent": "palm",
+    "child": "ring_upper",
+    "anchor": [
+     0.055,
+     -0.015,
+     0.1875
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.15
+      ],
+      [
+       4.0,
+       0.15
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "ring_bend",
+    "kind": "hinge",
+    "parent": "ring_upper",
+    "child": "ring_tip",
+    "anchor": [
+     0.055,
+     -0.015,
+     0.11250000000000002
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.06
+      ],
+      [
+       4.0,
+       0.06
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "little_knuckle",
+    "kind": "hinge",
+    "parent": "palm",
+    "child": "little_upper",
+    "anchor": [
+     0.055,
+     -0.045,
+     0.1875
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.15
+      ],
+      [
+       4.0,
+       0.15
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "little_bend",
+    "kind": "hinge",
+    "parent": "little_upper",
+    "child": "little_tip",
+    "anchor": [
+     0.055,
+     -0.045,
+     0.11250000000000002
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -0.3,
+     1.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       0.06
+      ],
+      [
+       4.0,
+       0.06
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "thumb_knuckle",
+    "kind": "hinge",
+    "parent": "palm",
+    "child": "thumb_upper",
+    "anchor": [
+     -0.055,
+     0.0,
+     0.1875
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -1.3,
+     0.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       -0.6
+      ],
+      [
+       4.0,
+       -0.6
+      ]
+     ],
+     "gain": 10.0
+    }
+   },
+   {
+    "name": "thumb_bend",
+    "kind": "hinge",
+    "parent": "thumb_upper",
+    "child": "thumb_tip",
+    "anchor": [
+     -0.055,
+     0.0,
+     0.11250000000000002
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": [
+     -1.3,
+     0.3
+    ],
+    "stiffness": 0.0,
+    "damping": 0.03,
+    "motor": {
+     "kind": "torque",
+     "value": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.0,
+       -0.24
+      ],
+      [
+       4.0,
+       -0.24
+      ]
+     ],
+     "gain": 10.0
+    }
+   }
+  ],
+  "loads": [],
+  "gears": [],
+  "cables": [],
+  "soft": []
+ }
+}

@@ -1,6 +1,6 @@
 # Installing Engineering Studio
 
-**Needs:** Windows 10 or 11, 64-bit, and about 500 MB of disk space. No administrator rights,
+**Needs:** Windows 10 or 11, 64-bit, and about 1 GB of disk space. No administrator rights,
 no Python and no internet connection are needed after the download.
 
 ## New install
@@ -20,7 +20,7 @@ no Python and no internet connection are needed after the download.
 Each release has a `.sha256` file. In PowerShell, run:
 
 ```powershell
-Get-FileHash .\EngineeringStudio-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\EngineeringStudio-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 The hash it prints must match the one in the `.sha256` file.

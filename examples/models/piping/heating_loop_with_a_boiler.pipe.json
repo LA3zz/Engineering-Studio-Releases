@@ -1,0 +1,254 @@
+{
+ "format": "engstudio-piping",
+ "version": 1,
+ "fluid": "Water",
+ "colour": "#2f80ed",
+ "T_amb": 291.15,
+ "h_out": 12.0,
+ "elbows": "long",
+ "nodes": [
+  {
+   "name": "Expansion",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "tank",
+   "level": 1.0,
+   "p": 50000.0,
+   "T": 318.15
+  },
+  {
+   "name": "a",
+   "x": 1.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "b",
+   "x": 2.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "c",
+   "x": 3.5,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "d",
+   "x": 3.5,
+   "y": 0.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "e",
+   "x": 3.5,
+   "y": 3.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "f",
+   "x": 3.5,
+   "y": 6.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "g",
+   "x": 5.1,
+   "y": 0.0,
+   "z": 0.4,
+   "kind": "joint"
+  },
+  {
+   "name": "r1a",
+   "x": 3.5,
+   "y": 3.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "r1b",
+   "x": 5.1,
+   "y": 3.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "r1c",
+   "x": 5.1,
+   "y": 3.0,
+   "z": 0.4,
+   "kind": "joint"
+  },
+  {
+   "name": "r2a",
+   "x": 3.5,
+   "y": 6.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "r2b",
+   "x": 5.1,
+   "y": 6.0,
+   "z": 1.2,
+   "kind": "joint"
+  },
+  {
+   "name": "r2c",
+   "x": 5.1,
+   "y": 6.0,
+   "z": 0.4,
+   "kind": "joint"
+  },
+  {
+   "name": "Back to boiler",
+   "x": 5.1,
+   "y": -1.0,
+   "z": 0.4,
+   "kind": "outlet",
+   "p": 55827.14
+  }
+ ],
+ "links": [
+  {
+   "name": "P1",
+   "a": "Expansion",
+   "b": "a",
+   "D": 0.028,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Circulator",
+   "a": "a",
+   "b": "b",
+   "D": 0.028,
+   "eps": 4.5e-05,
+   "component": "pump",
+   "H0": 6.0,
+   "Qmax": 0.0008,
+   "speed": 1.0,
+   "eta": 0.4
+  },
+  {
+   "name": "Boiler",
+   "a": "b",
+   "b": "c",
+   "D": 0.028,
+   "eps": 4.5e-05,
+   "component": "heater",
+   "power": 12000.0,
+   "insulation": 0.02
+  },
+  {
+   "name": "P2",
+   "a": "c",
+   "b": "d",
+   "D": 0.028,
+   "eps": 4.5e-05,
+   "component": "pipe",
+   "insulation": 0.02
+  },
+  {
+   "name": "P3",
+   "a": "d",
+   "b": "e",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "pipe",
+   "insulation": 0.02
+  },
+  {
+   "name": "P4",
+   "a": "e",
+   "b": "f",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "pipe",
+   "insulation": 0.02
+  },
+  {
+   "name": "Feed 1",
+   "a": "e",
+   "b": "r1a",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Radiator 1",
+   "a": "r1a",
+   "b": "r1b",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "heater",
+   "power": -4000.0
+  },
+  {
+   "name": "Out 1",
+   "a": "r1b",
+   "b": "r1c",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Feed 2",
+   "a": "f",
+   "b": "r2a",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Radiator 2",
+   "a": "r2a",
+   "b": "r2b",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "heater",
+   "power": -4000.0
+  },
+  {
+   "name": "Out 2",
+   "a": "r2b",
+   "b": "r2c",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Return 2",
+   "a": "r2c",
+   "b": "r1c",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Return",
+   "a": "r1c",
+   "b": "g",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P5",
+   "a": "g",
+   "b": "Back to boiler",
+   "D": 0.022,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  }
+ ],
+ "title": "Heating loop with a boiler"
+}

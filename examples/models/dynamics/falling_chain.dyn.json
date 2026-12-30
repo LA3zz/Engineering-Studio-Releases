@@ -1,0 +1,611 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "falling_chain",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.0005,
+  "integrator": "implicitfast",
+  "contacts": true,
+  "ground": 0.0,
+  "ground_friction": 0.5,
+  "ground_restitution": 0.5,
+  "bodies": [
+   {
+    "name": "l0",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.05,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l1",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.15000000000000002,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l2",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.25,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l3",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.35000000000000003,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l4",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.45,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l5",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.55,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l6",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.6500000000000001,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l7",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.7500000000000001,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l8",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.8500000000000001,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   },
+   {
+    "name": "l9",
+    "shape": "capsule",
+    "size": [
+     0.02,
+     0.08
+    ],
+    "mass": 0.05,
+    "pos": [
+     0.9500000000000001,
+     0.0,
+     0.5
+    ],
+    "euler": [
+     0.0,
+     90.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.5,
+    "restitution": 0.5,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "j1",
+    "kind": "ball",
+    "parent": "l0",
+    "child": "l1",
+    "anchor": [
+     0.1,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j2",
+    "kind": "ball",
+    "parent": "l1",
+    "child": "l2",
+    "anchor": [
+     0.2,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j3",
+    "kind": "ball",
+    "parent": "l2",
+    "child": "l3",
+    "anchor": [
+     0.30000000000000004,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j4",
+    "kind": "ball",
+    "parent": "l3",
+    "child": "l4",
+    "anchor": [
+     0.4,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j5",
+    "kind": "ball",
+    "parent": "l4",
+    "child": "l5",
+    "anchor": [
+     0.5,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j6",
+    "kind": "ball",
+    "parent": "l5",
+    "child": "l6",
+    "anchor": [
+     0.6000000000000001,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j7",
+    "kind": "ball",
+    "parent": "l6",
+    "child": "l7",
+    "anchor": [
+     0.7000000000000001,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j8",
+    "kind": "ball",
+    "parent": "l7",
+    "child": "l8",
+    "anchor": [
+     0.8,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "j9",
+    "kind": "ball",
+    "parent": "l8",
+    "child": "l9",
+    "anchor": [
+     0.9,
+     0.0,
+     0.5
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   }
+  ],
+  "loads": [],
+  "gears": []
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "format": "engstudio-piping",
+ "version": 1,
+ "fluid": "Water",
+ "colour": "#2f80ed",
+ "T_amb": 293.15,
+ "h_out": 10.0,
+ "elbows": "long",
+ "nodes": [
+  {
+   "name": "Mains",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "inlet",
+   "p": 350000.0,
+   "T": 283.15
+  },
+  {
+   "name": "N1",
+   "x": 3.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N2",
+   "x": 4.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N3",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N4",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 3.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N5",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 3.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N6",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tap 1",
+   "x": 6.0,
+   "y": 5.0,
+   "z": 2.0,
+   "kind": "outlet"
+  },
+  {
+   "name": "N7",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 6.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N8",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 6.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N9",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 5.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tap 2",
+   "x": 6.0,
+   "y": 5.0,
+   "z": 5.0,
+   "kind": "outlet"
+  },
+  {
+   "name": "N10",
+   "x": 6.0,
+   "y": 0.0,
+   "z": 9.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N11",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 9.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N12",
+   "x": 6.0,
+   "y": 4.0,
+   "z": 8.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tap 3",
+   "x": 6.0,
+   "y": 5.0,
+   "z": 8.0,
+   "kind": "outlet"
+  }
+ ],
+ "links": [
+  {
+   "name": "P1",
+   "a": "Mains",
+   "b": "N1",
+   "D": 0.032,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Stop valve",
+   "a": "N1",
+   "b": "N2",
+   "D": 0.032,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Ball",
+   "opening": 1.0
+  },
+  {
+   "name": "P2",
+   "a": "N2",
+   "b": "N3",
+   "D": 0.032,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P3",
+   "a": "N3",
+   "b": "N4",
+   "D": 0.025,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P4",
+   "a": "N4",
+   "b": "N5",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P5",
+   "a": "N5",
+   "b": "N6",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Tap valve 1",
+   "a": "N6",
+   "b": "Tap 1",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Globe",
+   "opening": 0.6
+  },
+  {
+   "name": "P6",
+   "a": "N4",
+   "b": "N7",
+   "D": 0.025,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P7",
+   "a": "N7",
+   "b": "N8",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P8",
+   "a": "N8",
+   "b": "N9",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Tap valve 2",
+   "a": "N9",
+   "b": "Tap 2",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Globe",
+   "opening": 0.6
+  },
+  {
+   "name": "P9",
+   "a": "N7",
+   "b": "N10",
+   "D": 0.025,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P10",
+   "a": "N10",
+   "b": "N11",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P11",
+   "a": "N11",
+   "b": "N12",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Tap valve 3",
+   "a": "N12",
+   "b": "Tap 3",
+   "D": 0.015,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Globe",
+   "opening": 0.6
+  }
+ ],
+ "title": "Water supply to three floors"
+}

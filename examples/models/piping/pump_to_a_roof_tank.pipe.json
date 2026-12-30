@@ -1,0 +1,166 @@
+{
+ "format": "engstudio-piping",
+ "version": 1,
+ "fluid": "Water",
+ "colour": "#2f80ed",
+ "T_amb": 293.15,
+ "h_out": 10.0,
+ "elbows": "long",
+ "nodes": [
+  {
+   "name": "Sump",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "tank",
+   "level": 1.0,
+   "T": 288.15
+  },
+  {
+   "name": "N1",
+   "x": 2.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N2",
+   "x": 3.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N3",
+   "x": 4.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N4",
+   "x": 4.5,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N5",
+   "x": 5.5,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N6",
+   "x": 7.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N7",
+   "x": 7.0,
+   "y": 0.0,
+   "z": 18.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N8",
+   "x": 7.0,
+   "y": 4.0,
+   "z": 18.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Roof tank",
+   "x": 7.0,
+   "y": 4.0,
+   "z": 20.0,
+   "kind": "tank",
+   "level": 0.5,
+   "T": 288.15
+  }
+ ],
+ "links": [
+  {
+   "name": "P1",
+   "a": "Sump",
+   "b": "N1",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Pump",
+   "a": "N1",
+   "b": "N2",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pump",
+   "H0": 32.0,
+   "Qmax": 0.008,
+   "speed": 1.0,
+   "eta": 0.68
+  },
+  {
+   "name": "P2",
+   "a": "N2",
+   "b": "N3",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Check",
+   "a": "N3",
+   "b": "N4",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "check"
+  },
+  {
+   "name": "Valve",
+   "a": "N4",
+   "b": "N5",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Gate",
+   "opening": 1.0
+  },
+  {
+   "name": "P3",
+   "a": "N5",
+   "b": "N6",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P4",
+   "a": "N6",
+   "b": "N7",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P5",
+   "a": "N7",
+   "b": "N8",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P6",
+   "a": "N8",
+   "b": "Roof tank",
+   "D": 0.05,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  }
+ ],
+ "title": "Pump to a roof tank"
+}

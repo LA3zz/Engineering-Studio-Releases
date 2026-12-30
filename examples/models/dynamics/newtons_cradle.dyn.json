@@ -1,0 +1,324 @@
+{
+ "format": "engstudio-dynamics",
+ "version": 1,
+ "model": {
+  "name": "newtons_cradle",
+  "gravity": [
+   0.0,
+   0.0,
+   -9.80665
+  ],
+  "step": 0.0001,
+  "integrator": "implicitfast",
+  "contacts": true,
+  "ground": null,
+  "ground_friction": 0.5,
+  "ground_restitution": 0.5,
+  "bodies": [
+   {
+    "name": "b0",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.1,
+    "pos": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.0,
+    "restitution": 1.0,
+    "collide": true
+   },
+   {
+    "name": "b1",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.1,
+    "pos": [
+     0.04,
+     0.0,
+     -0.3
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.0,
+    "restitution": 1.0,
+    "collide": true
+   },
+   {
+    "name": "b2",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.1,
+    "pos": [
+     0.08,
+     0.0,
+     -0.3
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.0,
+    "restitution": 1.0,
+    "collide": true
+   },
+   {
+    "name": "b3",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.1,
+    "pos": [
+     0.12,
+     0.0,
+     -0.3
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.0,
+    "restitution": 1.0,
+    "collide": true
+   },
+   {
+    "name": "b4",
+    "shape": "sphere",
+    "size": [
+     0.04
+    ],
+    "mass": 0.1,
+    "pos": [
+     0.16,
+     0.0,
+     -0.3
+    ],
+    "euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fixed": false,
+    "vel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "omega": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "color": "",
+    "density": null,
+    "file": "",
+    "scale": 1.0,
+    "part": "",
+    "friction": 0.0,
+    "restitution": 1.0,
+    "collide": true
+   }
+  ],
+  "joints": [
+   {
+    "name": "s0",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "b0",
+    "anchor": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.5,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "s1",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "b1",
+    "anchor": [
+     0.04,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "s2",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "b2",
+    "anchor": [
+     0.08,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "s3",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "b3",
+    "anchor": [
+     0.12,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   },
+   {
+    "name": "s4",
+    "kind": "hinge",
+    "parent": "world",
+    "child": "b4",
+    "anchor": [
+     0.16,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "axis2": null,
+    "initial": 0.0,
+    "rate": 0.0,
+    "limits": null,
+    "stiffness": 0.0,
+    "damping": 0.0,
+    "motor": null
+   }
+  ],
+  "loads": [],
+  "gears": []
+ }
+}

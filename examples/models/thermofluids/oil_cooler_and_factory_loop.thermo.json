@@ -1,0 +1,447 @@
+{
+ "format": "engstudio-thermofluids",
+ "version": 1,
+ "app": "heat",
+ "tabs": {
+  "fluids": 0,
+  "heat": 4
+ },
+ "tools": {
+  "pipe": {
+   "Q": 5.0,
+   "curve": [
+    [
+     "0",
+     "50",
+     "0",
+     "1.0"
+    ],
+    [
+     "4",
+     "45",
+     "60",
+     "2.0"
+    ],
+    [
+     "8",
+     "30",
+     "55",
+     "4.0"
+    ]
+   ],
+   "fluid": {
+    "T": 20.0,
+    "combo": "Water / steam",
+    "mu": 1.0,
+    "p": 101.325,
+    "pv": 2.34,
+    "rho": 1000.0
+   },
+   "has_pump": true,
+   "mode": "Operating point (pump or gravity flow)",
+   "outlet": "Into tank 2 (water level z2)",
+   "p1": 0.0,
+   "p2": 0.0,
+   "preset": "Building water supply (pump to a roof tank)",
+   "pump_at": 1,
+   "segs": [
+    [
+     "Suction",
+     "5",
+     "Round",
+     "52.5",
+     "0.045",
+     "0",
+     "1\u00d7 Pipe entrance (sharp); 1\u00d7 Foot valve with strainer",
+     "0"
+    ],
+    [
+     "Riser",
+     "25",
+     "Round",
+     "52.5",
+     "0.045",
+     "20",
+     "1\u00d7 Gate valve (open); 1\u00d7 Check valve (swing); 3\u00d7 Elbow 90\u00b0 (standard, threaded)",
+     "0"
+    ],
+    [
+     "Roof run",
+     "70",
+     "Round",
+     "52.5",
+     "0.045",
+     "0",
+     "2\u00d7 Elbow 90\u00b0 (standard, threaded); 1\u00d7 Pipe exit",
+     "0"
+    ]
+   ],
+   "z0": 0.0,
+   "z1": 2.0,
+   "z2": 22.0
+  },
+  "network": {
+   "fluid": {
+    "T": 15.0,
+    "combo": "Water / steam",
+    "mu": 1.0,
+    "p": 101.325,
+    "pv": 2.34,
+    "rho": 1000.0
+   },
+   "nodes": [
+    [
+     "Tank 1",
+     "0",
+     "0",
+     "30",
+     "0",
+     "0"
+    ],
+    [
+     "Tank 2",
+     "0",
+     "0",
+     "25",
+     "4",
+     "0"
+    ],
+    [
+     "J1",
+     "0",
+     "3",
+     "",
+     "1",
+     "0.5"
+    ],
+    [
+     "J2",
+     "0",
+     "4",
+     "",
+     "2",
+     "0.8"
+    ],
+    [
+     "J3",
+     "0",
+     "3",
+     "",
+     "3",
+     "0.5"
+    ],
+    [
+     "J4",
+     "0",
+     "5",
+     "",
+     "2",
+     "-0.6"
+    ]
+   ],
+   "pipes": [
+    [
+     "a",
+     "Tank 1",
+     "J1",
+     "150",
+     "Round",
+     "125",
+     "0.045",
+     "1"
+    ],
+    [
+     "b",
+     "J1",
+     "J2",
+     "120",
+     "Round",
+     "100",
+     "0.045",
+     "0"
+    ],
+    [
+     "c",
+     "J2",
+     "J3",
+     "120",
+     "Round",
+     "100",
+     "0.045",
+     "0"
+    ],
+    [
+     "d",
+     "J3",
+     "Tank 2",
+     "150",
+     "Round",
+     "125",
+     "0.045",
+     "1"
+    ],
+    [
+     "e",
+     "J1",
+     "J4",
+     "160",
+     "Round",
+     "80",
+     "0.045",
+     "0"
+    ],
+    [
+     "f",
+     "J4",
+     "J3",
+     "160",
+     "Round",
+     "80",
+     "0.045",
+     "0"
+    ],
+    [
+     "g",
+     "J2",
+     "J4",
+     "90",
+     "Round",
+     "65",
+     "0.045",
+     "0"
+    ]
+   ],
+   "preset": "Factory cooling loop (two tanks)"
+  },
+  "duct": {
+   "K": 1.5,
+   "L": 20.0,
+   "Q": 3600.0,
+   "a": 400.0,
+   "b": 250.0,
+   "eps": 0.15,
+   "fan": 60.0,
+   "fluid": {
+    "T": 20.0,
+    "combo": "Air (pseudo-pure)",
+    "mu": 1.0,
+    "p": 101.325,
+    "pv": 2.34,
+    "rho": 1000.0
+   },
+   "shape": "Rectangular"
+  },
+  "meter": {
+   "D": 100.0,
+   "Q": 8.0,
+   "d": 50.0,
+   "dp": 25.0,
+   "fluid": {
+    "T": 20.0,
+    "combo": "Water / steam",
+    "mu": 1.0,
+    "p": 101.325,
+    "pv": 2.34,
+    "rho": 1000.0
+   },
+   "gas": false,
+   "kappa": 1.4,
+   "kind": "Orifice plate",
+   "mode": "Flow from the differential pressure",
+   "taps": "Flange"
+  },
+  "wall": {
+   "A": 10.0,
+   "Ti": 20.0,
+   "To": -5.0,
+   "hi": 8.0,
+   "ho": 25.0,
+   "layers": [
+    [
+     "Gypsum plaster / plasterboard",
+     "15",
+     ""
+    ],
+    [
+     "Common brick",
+     "220",
+     ""
+    ],
+    [
+     "Expanded polystyrene (EPS)",
+     "80",
+     ""
+    ],
+    [
+     "Cement plaster",
+     "20",
+     ""
+    ]
+   ]
+  },
+  "insulation": {
+   "D": 52.5,
+   "Ta": 20.0,
+   "Tf": 180.0,
+   "cost": 1500.0,
+   "em": 0.9,
+   "hin": 5000.0,
+   "ho": 10.0,
+   "hours": 8000.0,
+   "kp": 50.0,
+   "layers": [
+    [
+     "Calcium silicate (pipe insulation)",
+     "50",
+     ""
+    ]
+   ],
+   "life": 10.0,
+   "price": 0.1,
+   "still": true,
+   "wall": 3.9
+  },
+  "fin": {
+   "H": 30.0,
+   "L": 100.0,
+   "N": 12,
+   "P": 20.0,
+   "Ta": 25.0,
+   "Tb": 100.0,
+   "W": 100.0,
+   "em": 0.8,
+   "fL": 50.0,
+   "fh": 25.0,
+   "ft": 3.0,
+   "fw": 100.0,
+   "h": 40.0,
+   "mat": "Aluminium",
+   "shape": "Rectangular",
+   "still": true,
+   "t": 1.5,
+   "what": "Heat sink (plate fins)"
+  },
+  "transient": {
+   "T0": 850.0,
+   "Tinf": 40.0,
+   "geom": "Long cylinder",
+   "h": 1500.0,
+   "mat": "Steel (carbon)",
+   "method": "1-D (finite volumes)",
+   "size": 25.0,
+   "target": 200.0,
+   "tend": 300.0,
+   "which": "centre"
+  },
+  "heated": {
+   "L": 6.0,
+   "T_in": 90.0,
+   "Tinf": 20.0,
+   "Tw": 30.0,
+   "cp": 4180.0,
+   "eps": 0.0015,
+   "flow": 0.03,
+   "fluid": "Engine oil SAE 30",
+   "hout": 10.0,
+   "k": 0.6,
+   "layers": [
+    [
+     "Steel (carbon)",
+     "3.6",
+     ""
+    ],
+    [
+     "Mineral (rock) wool",
+     "40",
+     ""
+    ]
+   ],
+   "mu": 1.0,
+   "p": 101.3,
+   "preset": "Oil cooler tube (water-cooled shell)",
+   "q": 20.0,
+   "rho": 1000.0,
+   "sec": {
+    "a": 12.0,
+    "b": 10.0,
+    "shape": "Round"
+   },
+   "target": 80.0,
+   "unit": "kg/s",
+   "use_target": true,
+   "wall": "Wall temperature fixed (steam, condensing, a bath)"
+  },
+  "exchanger": {
+   "A": 5.0,
+   "Tci": 20.0,
+   "Tco": 40.0,
+   "Thi": 90.0,
+   "Tho": 50.0,
+   "U": 1000.0,
+   "cpc": 4180.0,
+   "cph": 4180.0,
+   "kind": "Counterflow",
+   "mc": 2.0,
+   "mh": 1.0,
+   "task": "Rating: the area is known"
+  },
+  "radiation": {
+   "T1": 800.0,
+   "T2": 100.0,
+   "T3": 20.0,
+   "a": 500.0,
+   "b": 500.0,
+   "c": 500.0,
+   "case": "Parallel coaxial disks",
+   "e1": 0.85,
+   "e2": 0.6,
+   "third": "Reradiating walls"
+  },
+  "plate": {
+   "H": 100.0,
+   "W": 200.0,
+   "cT": 20.0,
+   "ch": 100.0,
+   "ck": "Fixed",
+   "cr": 20.0,
+   "cut": "None",
+   "cx": 100.0,
+   "cy": 50.0,
+   "edges": [
+    [
+     "left",
+     "Fixed",
+     "200",
+     "",
+     ""
+    ],
+    [
+     "right",
+     "Convection",
+     "20",
+     "50",
+     ""
+    ],
+    [
+     "bottom",
+     "Insulated",
+     "",
+     "",
+     ""
+    ],
+    [
+     "top",
+     "Convection",
+     "20",
+     "10",
+     ""
+    ]
+   ],
+   "mat": "Steel (carbon)",
+   "n": 80,
+   "nh": 50.0,
+   "nw": 80.0,
+   "q": 0.0
+  }
+ }
+}

@@ -23,7 +23,7 @@ scripts**. Download the newest installer from the
 To check a download by hand, compare it with the `.sha256` file attached to the release:
 
 ```powershell
-Get-FileHash .\EngineeringStudio-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\EngineeringStudio-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 ## What is in this repository

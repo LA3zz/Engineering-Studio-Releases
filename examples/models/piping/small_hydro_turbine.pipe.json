@@ -1,0 +1,119 @@
+{
+ "format": "engstudio-piping",
+ "version": 1,
+ "fluid": "Water",
+ "colour": "#2f80ed",
+ "T_amb": 293.15,
+ "h_out": 10.0,
+ "elbows": "long",
+ "nodes": [
+  {
+   "name": "Lake",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 60.0,
+   "kind": "tank",
+   "level": 3.0,
+   "T": 281.15
+  },
+  {
+   "name": "N1",
+   "x": 8.0,
+   "y": 0.0,
+   "z": 60.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N2",
+   "x": 10.0,
+   "y": 0.0,
+   "z": 60.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N3",
+   "x": 70.0,
+   "y": 0.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N4",
+   "x": 73.0,
+   "y": 0.0,
+   "z": 2.0,
+   "kind": "joint"
+  },
+  {
+   "name": "N5",
+   "x": 75.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "joint"
+  },
+  {
+   "name": "Tailrace",
+   "x": 80.0,
+   "y": 0.0,
+   "z": 0.0,
+   "kind": "outlet"
+  }
+ ],
+ "links": [
+  {
+   "name": "P1",
+   "a": "Lake",
+   "b": "N1",
+   "D": 0.25,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Intake valve",
+   "a": "N1",
+   "b": "N2",
+   "D": 0.25,
+   "eps": 4.5e-05,
+   "component": "valve",
+   "valve": "Butterfly",
+   "opening": 1.0
+  },
+  {
+   "name": "Penstock",
+   "a": "N2",
+   "b": "N3",
+   "D": 0.25,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "P2",
+   "a": "N3",
+   "b": "N4",
+   "D": 0.25,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  },
+  {
+   "name": "Turbine",
+   "a": "N4",
+   "b": "N5",
+   "D": 0.25,
+   "eps": 4.5e-05,
+   "component": "turbine",
+   "Hr": 50.0,
+   "Qr": 0.12,
+   "opening": 1.0,
+   "eta": 0.88
+  },
+  {
+   "name": "P3",
+   "a": "N5",
+   "b": "Tailrace",
+   "D": 0.3,
+   "eps": 4.5e-05,
+   "component": "pipe"
+  }
+ ],
+ "title": "Small hydro turbine"
+}

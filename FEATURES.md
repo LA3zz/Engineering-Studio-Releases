@@ -1,4 +1,4 @@
-# Engineering Studio: features (version 1.0.0)
+# Engineering Studio: features (version 1.1.0)
 
 An offline, MATLAB-style desktop environment for engineering students. You write `.m`
 scripts, run them with F5, and get MATLAB-like output, figures and engineering tools. It runs
@@ -16,6 +16,8 @@ entirely on your computer, with no licence server and no internet connection nee
 - [Engineering toolboxes](#engineering-toolboxes)
 - [Finite elements](#finite-elements)
 - [CAD Studio](#cad-studio)
+- [Dynamics](#dynamics)
+- [Fluids, Heat Transfer and 3-D Piping](#fluids-heat-transfer-and-3-d-piping)
 - [Vibrations](#vibrations)
 - [Machines: mechanisms, gears and cams](#machines-mechanisms-gears-and-cams)
 - [Property Tables](#property-tables)
@@ -34,7 +36,8 @@ entirely on your computer, with no licence server and no internet connection nee
   - Function files: `myfunc.m` in the Current Folder, or in a folder added with `addpath`, is
     called by its name, the same as in MATLAB.
 - **Errors:** `error`, `assert`, `try/catch err`, `MException`, `rethrow`.
-- **Workspaces:** `eval`, `evalin`, `assignin`, `narginchk`.
+- **Tables:** `table`, `readtable`, `writetable`, `groupsummary`, joins, `sortrows`, `varfun`.
+- **Workspaces:** `global`, `persistent`, `eval`, `evalin`, `assignin`, `narginchk`.
 - **Types:** `int8` ... `uint64` and `single` (saturating arithmetic), `string`, `datetime` /
   `duration`, struct arrays, N-D arrays, RGB images (`imread`, `imshow`, `imwrite`),
   `containers.Map`, `inputParser`, `onCleanup`.
@@ -71,7 +74,8 @@ entirely on your computer, with no licence server and no internet connection nee
 - **Calculus and roots:** `integral`, `integral2`, `integral3`, `fzero`, `fsolve`,
   `gradient`.
 - **Differential equations:** `ode45`, `ode23`, `ode15s`, `ode113`, with `odeset` options;
-  boundary-value and delay problems with `bvp4c`, `bvp5c`, `dde23`, and `pdepe`.
+  boundary-value and delay problems with `bvp4c`, `bvp5c`, `dde23`, and `pdepe`; `Events` and `deval`.
+- **Curve fitting:** `fit`, `fittype`, `confint`, `predint`, `fitlm`.
 - **Optimisation:** `fminsearch`, `fmincon`, `linprog`, `lsqcurvefit`, `lsqnonlin`,
   `lsqnonneg`.
 - **Interpolation:** `interp1`, `interp2`, `interpn`, `griddata`, `spline`, `pchip`.
@@ -81,8 +85,8 @@ entirely on your computer, with no licence server and no internet connection nee
   `pwelch`, `spectrogram`.
 - **Special functions:** `erf`, `gamma`, `beta`, Bessel functions, `airy`, `legendre`,
   elliptic integrals.
-- **Symbolic maths:** `syms`, `diff`, `int`, `limit`, `taylor`, `solve`, `laplace`,
-  `simplify`.
+- **Symbolic maths:** `syms`, `diff`, `int`, `limit`, `taylor`, `solve`, `dsolve`,
+  `laplace`, `simplify`, `vpa`.
 - **Step-by-step solving:** `solvesteps` prints the worked steps for equations.
 
 ## Plotting
@@ -107,12 +111,16 @@ entirely on your computer, with no licence server and no internet connection nee
 ## Control systems
 
 - **Building and analysing models:**
-  - Models: `tf`, `zpk`, `ss`, `feedback`, `c2d`, `pade`.
+  - Models: `tf`, `zpk`, `ss`, `feedback`, `c2d`, `d2c`, `pade`, with time delays and several
+    inputs and outputs.
+  - State-space design: `place`, `lqr`, `kalman`.
   - Analysis: `pole`, `damp`, `stepinfo`, `margin`.
 - **Response plots:** `step`, `impulse`, `lsim`, `bode`, `nyquist`, `rlocus`, `pzmap`.
 - **PID design:** `pid` (continuous and discrete) and `pidtune`.
 - **Interactive PID Tuner:** drag Kp, Ki and Kd and watch the step response, overshoot,
   settling time and margins update live.
+- **Control System Designer:** drag poles, zeros and the gain on the root locus and Bode plots.
+- **Control Lab:** tune a drone, rocket, robot and more live in 3-D: 16 scenes and 54 missions.
 - **System identification:** `iddata`, `arx`, `tfest`, `compare` fit transfer functions to
   measured data.
 
@@ -120,12 +128,15 @@ entirely on your computer, with no licence server and no internet connection nee
 
 - **Building models:** a drag-and-drop block library, wiring, parameter dialogs, scopes and
   subsystems.
-- **55 blocks:**
+- **Blocks:**
   - Sources and sinks, including signal generator, chirp and noise.
   - Math and logic.
   - Continuous and discrete, including discrete PID.
   - Nonlinear: rate limiter, backlash, friction.
   - Lookup tables, Mux/Demux, transport delay.
+- **State charts and physical networks:** electrical, rotational, translational, hydraulic and
+  thermal.
+- **Linearise a model** and tune it in the PID Tuner.
 - **Solvers:** ode45, ode23, ode15s, ode113, RK4 and Euler.
 - **From scripts:** `sim('model.esmodel')`.
 - **C++ code generation:** produces a fixed-step C++17 class, plus `main.cpp` and
@@ -174,6 +185,8 @@ There are 12 toolboxes with 104 functions:
 
 ## CAD Studio
 
+- **Sketches with the mouse:** snapping, relations and dimensions; live previews; Sweep, Loft,
+  Rib, Draft and Wrap; motion studies with motors.
 - **Parts from a history of steps:** boxes, cylinders, spheres, cones and tori; sketches;
   extrude, revolve, union, cut, fillet, chamfer, shell, holes (counterbored, countersunk,
   tapped M2-M30), mirror and patterns. Change any step and the later steps run again.
@@ -183,6 +196,26 @@ There are 12 toolboxes with 104 functions:
   PDF / SVG / DXF export and a tolerance stack-up.
 - **Files:** STEP, IGES and STL; **Send to FEA** and **Send to Vibrations**.
 - About 40 `cad*` script commands (`cadbox`, `cadextrude`, `cadfillet`, `cadmate`, ...).
+
+## Dynamics
+
+- **Projectiles** with drag, spin and wind, and aiming at a target.
+- **Linked bodies:** joints, motors, springs, cables, muscles and soft bodies, with ready scenes
+  such as robots, a chain and a cloth.
+- **Vehicle:** four ready cars and test manoeuvres, or drive from the keyboard or a gamepad.
+- **Crash:** estimates against a wall, barrier, pole or another car. For learning, not for
+  safety work.
+- **Challenges and collisions:** 20 challenges scored with stars; spheres and boxes that bounce,
+  slide and stack.
+- Script commands such as `projectile`, `dynsim`, `vehicle` and `crash`.
+
+## Fluids, Heat Transfer and 3-D Piping
+
+- **Fluids:** pipe systems with pumps, pipe networks, ducts and flow meters.
+- **Heat Transfer:** walls, insulation, fins, cooling, heat exchangers, radiation, heated pipes
+  and 2-D conduction.
+- **3-D Piping:** build a system with valves, pumps, turbines and tanks, and see the flow,
+  pressure and temperature change as you move a slider.
 
 ## Vibrations
 
@@ -217,7 +250,7 @@ example models in `examples/models`.
   stiffness and transmission error; AGMA and Lewis strength; gear trains, planetary sets
   and differentials; non-circular gears.
 - **More:** spatial linkages and linkage synthesis, barrel and end cams in 3-D, Geneva
-  wheels and cam indexers, and 3-D collisions.
+  wheels and cam indexers.
 
 ## Property Tables
 
@@ -252,8 +285,7 @@ and FEA). Open one and press F5: each command prints `PASS` or `FAIL`. Its
 
 - **FEA:** one linear isotropic material per part; no thermal stress or radiation; no
   mode-shape animation yet.
-- **Language:** no `classdef`; `ode45` does not return a solution structure for `deval`;
-  `std` / `var` do not take `'omitnan'`; `datetime` and `containers.Map` are not saved to
+- **Language:** no `classdef`; `std` / `var` do not take `'omitnan'`; `datetime` and `containers.Map` are not saved to
   .mat files; no time zones.
 
 The full manual is in [docs/Engineering_Studio_User_Manual.pdf](docs/Engineering_Studio_User_Manual.pdf).
